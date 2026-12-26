@@ -5,7 +5,7 @@
 | 研究问题 | 阅读与汇报 | 复现与复核 |
 |---|---|---|
 | 原版实验 · 单层 U-Net 的四种损失对 T1、T2 有何影响？ | [原版报告](artifacts/epoch100/submission/KCL-MRI-report-100epochs.pdf) · [原版 PPT](artifacts/epoch100/submission/KCL-MRI-slides-100epochs.pptx) | [100 轮复现指南](RUN100.md) · [原版实验说明](docs/实验说明.md) |
-| T1 扩展 · 真实邻层、生成路径和跨设备预训练能保留多少个体信息？ | [扩展报告](extensions/subject-fidelity/REPORT.md) · [15 页 PPT](extensions/subject-fidelity/slides/briefing.pptx) · [在线阅读 PDF](extensions/subject-fidelity/slides/briefing.pdf) | [实验目录](extensions/subject-fidelity/) · [原始数值与字段](extensions/subject-fidelity/raw/) · [输入清单](extensions/subject-fidelity/data/) · [完整复跑](extensions/subject-fidelity/REPRODUCE.md) |
+| T1 扩展 · 真实邻层、生成路径和跨设备预训练能保留多少个体信息？ | [扩展报告](extensions/subject-fidelity/REPORT.md) · [12 页 PPT](extensions/subject-fidelity/slides/briefing.pptx) · [在线阅读 PDF](extensions/subject-fidelity/slides/briefing.pdf) | [实验目录](extensions/subject-fidelity/) · [原始数值与字段](extensions/subject-fidelity/raw/) · [输入清单](extensions/subject-fidelity/data/) · [完整复跑](extensions/subject-fidelity/REPRODUCE.md) |
 
 ## 先复核扩展结果
 

@@ -1,6 +1,6 @@
 # 复现实验
 
-本目录是对原项目的增量扩展，沿用仓库根目录的 `src/kcl_mri`、`splits/kcl_v1.json` 和 `artifacts/qc/T1/summary.csv`。基于上游版本 `dcaf8f52d740a4bb10517b389d49be3e9ed20e8d`。请保留相对目录结构。公开包包含[去标识的数值记录](raw/)，不含影像或扩展权重。若只核对已发布的表格，在仓库根目录运行 `python3 extensions/subject-fidelity/verify.py` 即可。
+本目录是对原项目的增量扩展，沿用仓库根目录的 `src/kcl_mri`、`splits/kcl_v1.json` 和 `artifacts/qc/T1/summary.csv`。基于上游版本 `dcaf8f52d740a4bb10517b389d49be3e9ed20e8d`。请保留相对目录结构。公开包包含[去标识的数值记录](raw/)，汇报含 KCL 公开数据的处理后切片示例，不含原始扫描体积或扩展权重。若只核对已发布的表格，在仓库根目录运行 `python3 extensions/subject-fidelity/verify.py` 即可。
 
 ## 环境与快速检查
 

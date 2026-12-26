@@ -2,7 +2,7 @@
 
 本目录补充原项目的 T1 实验，使用原有 23 人划分与评价窗口。核心对照是把同一层重复三次，再与前、中、后三层真实输入相比。这样可以检验性能变化是否来自相邻切片提供的信息。
 
-[15 页 PPT](slides/briefing.pptx) · [PDF 预览](slides/briefing.pdf) · [原始数值记录](raw/) · [88 份输入文件](data/) · [中文报告](REPORT.md) · [复现步骤](REPRODUCE.md) · [固定测试比较](tables/test.csv) · [采样与推理成本](tables/sampling.csv) · [实验代码](code/)
+[12 页 PPT](slides/briefing.pptx) · [PDF 预览](slides/briefing.pdf) · [原始数值记录](raw/) · [88 份输入文件](data/) · [中文报告](REPORT.md) · [复现步骤](REPRODUCE.md) · [固定测试比较](tables/test.csv) · [采样与推理成本](tables/sampling.csv) · [实验代码](code/)
 
 ## 最重要的三项结果
 
@@ -28,4 +28,4 @@
 
 **复跑模型。** 按[复现步骤](REPRODUCE.md)从原始来源获取文件，验证 SHA-256，执行预处理、训练、验证选型和固定测试。[推理示例脚本](code/examples.py)在有授权数据和测试输出的环境中生成正反例对照图。
 
-公开仓库不包含原始影像、代号映射、扩展权重、私人日志或自采材料。本次未接入本组自采数据。结果仅供教学研究。
+汇报用 [KCL 公开配对数据](https://github.com/OpenNeuroDatasets/ds006557/blob/main/dataset_description.json)的去标识切片演示邻层输入、重建结果和误差分布。仓库不含原始扫描体积、代号映射、扩展权重、私人日志或自采材料。本次未接入本组自采数据。结果仅供教学研究。
