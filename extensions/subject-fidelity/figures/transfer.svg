@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 680" width="1160" height="680" role="img">
+<title>从 64 mT 迁移到 0.2 T，需要在目标域微调</title>
+<rect width="1160" height="680" fill="#FAFCFC"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<text x="50" y="65" font-size="35" fill="#132D42" text-anchor="start" font-weight="700">从 64 mT 迁移到 0.2 T，需要在目标域微调</text>
+<text x="50" y="112" font-size="22" fill="#46647B" text-anchor="start" font-weight="400">北邮 10 人逐人留一 · 每折 9 人训练，1 人评估。从头训练和微调均为 40 轮。</text>
+<text x="70" y="186" font-size="25" fill="#132D42" text-anchor="start" font-weight="700">SSIM ↑</text>
+<line x1="70" y1="502" x2="365" y2="502" stroke="#46647B" stroke-width="2" stroke-linecap="round"/>
+<rect x="85" y="338.17982769230775" width="70" height="163.82017230769227" rx="3" fill="#46647B"/>
+<text x="120" y="325.17982769230775" font-size="20" fill="#46647B" text-anchor="middle" font-weight="700">0.3958</text>
+<text x="120" y="539" font-size="20" fill="#132D42" text-anchor="middle" font-weight="400">直接</text>
+<rect x="181" y="288.3378523076923" width="70" height="213.66214769230768" rx="3" fill="#406BA0"/>
+<text x="216" y="275.3378523076923" font-size="20" fill="#406BA0" text-anchor="middle" font-weight="700">0.5163</text>
+<text x="216" y="539" font-size="20" fill="#132D42" text-anchor="middle" font-weight="400">从头</text>
+<rect x="277" y="271.5017630769231" width="70" height="230.4982369230769" rx="3" fill="#00796D"/>
+<text x="312" y="258.5017630769231" font-size="20" fill="#00796D" text-anchor="middle" font-weight="700">0.5570</text>
+<text x="312" y="539" font-size="20" fill="#132D42" text-anchor="middle" font-weight="400">微调</text>
+<text x="438" y="186" font-size="25" fill="#132D42" text-anchor="start" font-weight="700">MAE ↓</text>
+<line x1="438" y1="502" x2="733" y2="502" stroke="#46647B" stroke-width="2" stroke-linecap="round"/>
+<rect x="453" y="281.1019470588235" width="70" height="220.89805294117647" rx="3" fill="#46647B"/>
+<text x="488" y="268.1019470588235" font-size="20" fill="#46647B" text-anchor="middle" font-weight="700">0.1396</text>
+<text x="488" y="539" font-size="20" fill="#132D42" text-anchor="middle" font-weight="400">直接</text>
+<rect x="549" y="332.5996235294118" width="70" height="169.4003764705882" rx="3" fill="#406BA0"/>
+<text x="584" y="319.5996235294118" font-size="20" fill="#406BA0" text-anchor="middle" font-weight="700">0.1071</text>
+<text x="584" y="539" font-size="20" fill="#132D42" text-anchor="middle" font-weight="400">从头</text>
+<rect x="645" y="346.98637647058825" width="70" height="155.01362352941175" rx="3" fill="#00796D"/>
+<text x="680" y="333.98637647058825" font-size="20" fill="#00796D" text-anchor="middle" font-weight="700">0.0980</text>
+<text x="680" y="539" font-size="20" fill="#132D42" text-anchor="middle" font-weight="400">微调</text>
+<text x="806" y="186" font-size="25" fill="#132D42" text-anchor="start" font-weight="700">PSNR ↑，dB</text>
+<line x1="806" y1="502" x2="1101" y2="502" stroke="#46647B" stroke-width="2" stroke-linecap="round"/>
+<rect x="821" y="316.99977176190475" width="70" height="185.00022823809522" rx="3" fill="#46647B"/>
+<text x="856" y="303.99977176190475" font-size="20" fill="#46647B" text-anchor="middle" font-weight="700">14.44</text>
+<text x="856" y="539" font-size="20" fill="#132D42" text-anchor="middle" font-weight="400">直接</text>
+<rect x="917" y="286.8800082857143" width="70" height="215.1199917142857" rx="3" fill="#406BA0"/>
+<text x="952" y="273.8800082857143" font-size="20" fill="#406BA0" text-anchor="middle" font-weight="700">16.79</text>
+<text x="952" y="539" font-size="20" fill="#132D42" text-anchor="middle" font-weight="400">从头</text>
+<rect x="1013" y="279.86204166666664" width="70" height="222.13795833333333" rx="3" fill="#00796D"/>
+<text x="1048" y="266.86204166666664" font-size="20" fill="#00796D" text-anchor="middle" font-weight="700">17.34</text>
+<text x="1048" y="539" font-size="20" fill="#132D42" text-anchor="middle" font-weight="400">微调</text>
+<line x1="50" y1="606" x2="1110" y2="606" stroke="#E5EEEF" stroke-width="2" stroke-linecap="round"/>
+<text x="50" y="649" font-size="19" fill="#46647B" text-anchor="start" font-weight="400">微调相对从头训练的 SSIM 平均提高 0.0407，10 人中有 9 人改善。各折训练集有重叠。</text>
+</g></svg>

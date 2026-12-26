@@ -1,0 +1,12 @@
+code/*
+!code/*.py
+!code/*.sh
+**/__pycache__/
+*.pyc
+*.nii
+*.nii.gz
+*.npz
+*.npy
+*.pth
+*.pt
+*.ckpt

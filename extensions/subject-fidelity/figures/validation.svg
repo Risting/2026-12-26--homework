@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 680" width="1160" height="680" role="img">
+<title>真实邻层带来增益，等权融合进一步改善</title>
+<rect width="1160" height="680" fill="#FAFCFC"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<text x="50" y="65" font-size="35" fill="#132D42" text-anchor="start" font-weight="700">真实邻层带来增益，等权融合进一步改善</text>
+<text x="50" y="112" font-size="22" fill="#46647B" text-anchor="start" font-weight="400">KCL 验证集 · 3 人平均 SSIM，越高越好。每个点代表一种训练方案。</text>
+<line x1="320.0" y1="173" x2="320.0" y2="583" stroke="#E5EEEF" stroke-width="2" stroke-linecap="round"/>
+<text x="320.0" y="161" font-size="18" fill="#46647B" text-anchor="middle" font-weight="400">0.43</text>
+<line x1="420.0000000000001" y1="173" x2="420.0000000000001" y2="583" stroke="#E5EEEF" stroke-width="2" stroke-linecap="round"/>
+<text x="420.0000000000001" y="161" font-size="18" fill="#46647B" text-anchor="middle" font-weight="400">0.44</text>
+<line x1="520.0000000000002" y1="173" x2="520.0000000000002" y2="583" stroke="#E5EEEF" stroke-width="2" stroke-linecap="round"/>
+<text x="520.0000000000002" y="161" font-size="18" fill="#46647B" text-anchor="middle" font-weight="400">0.45</text>
+<line x1="619.9999999999998" y1="173" x2="619.9999999999998" y2="583" stroke="#E5EEEF" stroke-width="2" stroke-linecap="round"/>
+<text x="619.9999999999998" y="161" font-size="18" fill="#46647B" text-anchor="middle" font-weight="400">0.46</text>
+<line x1="719.9999999999998" y1="173" x2="719.9999999999998" y2="583" stroke="#E5EEEF" stroke-width="2" stroke-linecap="round"/>
+<text x="719.9999999999998" y="161" font-size="18" fill="#46647B" text-anchor="middle" font-weight="400">0.47</text>
+<line x1="819.9999999999999" y1="173" x2="819.9999999999999" y2="583" stroke="#E5EEEF" stroke-width="2" stroke-linecap="round"/>
+<text x="819.9999999999999" y="161" font-size="18" fill="#46647B" text-anchor="middle" font-weight="400">0.48</text>
+<line x1="920.0" y1="173" x2="920.0" y2="583" stroke="#E5EEEF" stroke-width="2" stroke-linecap="round"/>
+<text x="920.0" y="161" font-size="18" fill="#46647B" text-anchor="middle" font-weight="400">0.49</text>
+<line x1="1020.0000000000001" y1="173" x2="1020.0000000000001" y2="583" stroke="#E5EEEF" stroke-width="2" stroke-linecap="round"/>
+<text x="1020.0000000000001" y="161" font-size="18" fill="#46647B" text-anchor="middle" font-weight="400">0.50</text>
+<text x="50" y="200" font-size="21" fill="#132D42" text-anchor="start" font-weight="400">单层 U-Net</text>
+<line x1="320" y1="193" x2="579.01" y2="193" stroke="#406BA0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="579.01" cy="193.00" r="7" fill="#406BA0"/>
+<text x="597.01" y="200" font-size="20" fill="#406BA0" text-anchor="start" font-weight="700">0.4559</text>
+<text x="50" y="242" font-size="21" fill="#132D42" text-anchor="start" font-weight="400">重复中心层</text>
+<line x1="320" y1="235" x2="586.8399999999999" y2="235" stroke="#406BA0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="586.84" cy="235.00" r="7" fill="#406BA0"/>
+<text x="604.8399999999999" y="242" font-size="20" fill="#406BA0" text-anchor="start" font-weight="700">0.4567</text>
+<text x="50" y="284" font-size="21" fill="#132D42" text-anchor="start" font-weight="400">真实邻层 U-Net</text>
+<line x1="320" y1="277" x2="852.53" y2="277" stroke="#00796D" stroke-width="3" stroke-linecap="round"/>
+<circle cx="852.53" cy="277.00" r="7" fill="#00796D"/>
+<text x="870.53" y="284" font-size="20" fill="#00796D" text-anchor="start" font-weight="700">0.4833</text>
+<text x="50" y="326" font-size="21" fill="#132D42" text-anchor="start" font-weight="400">直接回归</text>
+<line x1="320" y1="319" x2="789.9399999999998" y2="319" stroke="#406BA0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="789.94" cy="319.00" r="7" fill="#406BA0"/>
+<text x="807.9399999999998" y="326" font-size="20" fill="#406BA0" text-anchor="start" font-weight="700">0.4770</text>
+<text x="50" y="368" font-size="21" fill="#132D42" text-anchor="start" font-weight="400">条件流</text>
+<line x1="320" y1="361" x2="745.5200000000003" y2="361" stroke="#406BA0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="745.52" cy="361.00" r="7" fill="#406BA0"/>
+<text x="763.5200000000003" y="368" font-size="20" fill="#406BA0" text-anchor="start" font-weight="700">0.4726</text>
+<text x="50" y="410" font-size="21" fill="#132D42" text-anchor="start" font-weight="400">粗重建后回归</text>
+<line x1="320" y1="403" x2="810.2299999999998" y2="403" stroke="#406BA0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="810.23" cy="403.00" r="7" fill="#406BA0"/>
+<text x="828.2299999999998" y="410" font-size="20" fill="#406BA0" text-anchor="start" font-weight="700">0.4790</text>
+<text x="50" y="452" font-size="21" fill="#132D42" text-anchor="start" font-weight="400">残差流</text>
+<line x1="320" y1="445" x2="770.5399999999998" y2="445" stroke="#406BA0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="770.54" cy="445.00" r="7" fill="#406BA0"/>
+<text x="788.5399999999998" y="452" font-size="20" fill="#406BA0" text-anchor="start" font-weight="700">0.4751</text>
+<text x="50" y="494" font-size="21" fill="#132D42" text-anchor="start" font-weight="400">独立多尺度流</text>
+<line x1="320" y1="487" x2="788.3300000000002" y2="487" stroke="#406BA0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="788.33" cy="487.00" r="7" fill="#406BA0"/>
+<text x="806.3300000000002" y="494" font-size="20" fill="#406BA0" text-anchor="start" font-weight="700">0.4768</text>
+<text x="50" y="536" font-size="21" fill="#132D42" text-anchor="start" font-weight="400">自回归多尺度流</text>
+<line x1="320" y1="529" x2="747.2300000000001" y2="529" stroke="#406BA0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="747.23" cy="529.00" r="7" fill="#406BA0"/>
+<text x="765.2300000000001" y="536" font-size="20" fill="#406BA0" text-anchor="start" font-weight="700">0.4727</text>
+<text x="50" y="578" font-size="21" fill="#132D42" text-anchor="start" font-weight="400">邻层与残差回归融合</text>
+<line x1="320" y1="571" x2="970.0600000000001" y2="571" stroke="#00796D" stroke-width="3" stroke-linecap="round"/>
+<circle cx="970.06" cy="571.00" r="7" fill="#00796D"/>
+<text x="988.0600000000001" y="578" font-size="20" fill="#00796D" text-anchor="start" font-weight="700">0.4950</text>
+<line x1="50" y1="606" x2="1110" y2="606" stroke="#E5EEEF" stroke-width="2" stroke-linecap="round"/>
+<text x="50" y="649" font-size="19" fill="#46647B" text-anchor="start" font-weight="400">横轴从 0.43 起。仅展示部分方案，完整候选及逐项指标见验证汇总表。</text>
+</g></svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 680" width="1160" height="680" role="img">
+<title>高频个体匹配对轻微错位敏感</title>
+<rect width="1160" height="680" fill="#FAFCFC"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<text x="50" y="65" font-size="35" fill="#132D42" text-anchor="start" font-weight="700">高频个体匹配对轻微错位敏感</text>
+<text x="50" y="112" font-size="22" fill="#46647B" text-anchor="start" font-weight="400">KCL 验证集 · 本人 3T 与其他两人 3T 的高频相关系数之差，按受试者平均</text>
+<line x1="133" y1="545.0" x2="795" y2="545.0" stroke="#E5EEEF" stroke-width="2" stroke-linecap="round"/>
+<text x="112" y="552.0" font-size="20" fill="#46647B" text-anchor="end" font-weight="400">0.00</text>
+<line x1="133" y1="478.0" x2="795" y2="478.0" stroke="#E5EEEF" stroke-width="2" stroke-linecap="round"/>
+<text x="112" y="485.0" font-size="20" fill="#46647B" text-anchor="end" font-weight="400">0.05</text>
+<line x1="133" y1="411.0" x2="795" y2="411.0" stroke="#E5EEEF" stroke-width="2" stroke-linecap="round"/>
+<text x="112" y="418.0" font-size="20" fill="#46647B" text-anchor="end" font-weight="400">0.10</text>
+<line x1="133" y1="344.0" x2="795" y2="344.0" stroke="#E5EEEF" stroke-width="2" stroke-linecap="round"/>
+<text x="112" y="351.0" font-size="20" fill="#46647B" text-anchor="end" font-weight="400">0.15</text>
+<line x1="133" y1="277.0" x2="795" y2="277.0" stroke="#E5EEEF" stroke-width="2" stroke-linecap="round"/>
+<text x="112" y="284.0" font-size="20" fill="#46647B" text-anchor="end" font-weight="400">0.20</text>
+<line x1="133" y1="210.0" x2="795" y2="210.0" stroke="#E5EEEF" stroke-width="2" stroke-linecap="round"/>
+<text x="112" y="217.0" font-size="20" fill="#46647B" text-anchor="end" font-weight="400">0.25</text>
+<text x="170" y="583" font-size="21" fill="#132D42" text-anchor="middle" font-weight="400">0 mm</text>
+<text x="465" y="583" font-size="21" fill="#132D42" text-anchor="middle" font-weight="400">1 mm</text>
+<text x="760" y="583" font-size="21" fill="#132D42" text-anchor="middle" font-weight="400">2 mm</text>
+<line x1="170" y1="211.65891999999997" x2="465" y2="255.99282" stroke="#00796D" stroke-width="4" stroke-linecap="round"/>
+<line x1="465" y1="255.99282" x2="760" y2="363.05211999999995" stroke="#00796D" stroke-width="4" stroke-linecap="round"/>
+<circle cx="170.00" cy="211.66" r="7" fill="#00796D"/>
+<text x="170" y="196.65891999999997" font-size="19" fill="#00796D" text-anchor="middle" font-weight="600">0.249</text>
+<circle cx="465.00" cy="255.99" r="7" fill="#00796D"/>
+<text x="465" y="240.99282" font-size="19" fill="#00796D" text-anchor="middle" font-weight="600">0.216</text>
+<circle cx="760.00" cy="363.05" r="7" fill="#00796D"/>
+<text x="760" y="348.05211999999995" font-size="19" fill="#00796D" text-anchor="middle" font-weight="600">0.136</text>
+<line x1="850" y1="234" x2="894" y2="234" stroke="#00796D" stroke-width="4" stroke-linecap="round"/>
+<circle cx="872.00" cy="234.00" r="6" fill="#00796D"/>
+<text x="910" y="242" font-size="21" fill="#132D42" text-anchor="start" font-weight="400">所选融合</text>
+<line x1="170" y1="239.29374" x2="465" y2="280.98784" stroke="#406BA0" stroke-width="4" stroke-linecap="round"/>
+<line x1="465" y1="280.98784" x2="760" y2="379.75656000000004" stroke="#406BA0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="170.00" cy="239.29" r="7" fill="#406BA0"/>
+<text x="170" y="268.29374" font-size="19" fill="#406BA0" text-anchor="middle" font-weight="600">0.228</text>
+<circle cx="465.00" cy="280.99" r="7" fill="#406BA0"/>
+<text x="465" y="309.98784" font-size="19" fill="#406BA0" text-anchor="middle" font-weight="600">0.197</text>
+<circle cx="760.00" cy="379.76" r="7" fill="#406BA0"/>
+<text x="760" y="408.75656000000004" font-size="19" fill="#406BA0" text-anchor="middle" font-weight="600">0.123</text>
+<line x1="850" y1="285" x2="894" y2="285" stroke="#406BA0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="872.00" cy="285.00" r="6" fill="#406BA0"/>
+<text x="910" y="293" font-size="21" fill="#132D42" text-anchor="start" font-weight="400">真实邻层</text>
+<line x1="170" y1="382.73404000000005" x2="465" y2="404.8159" stroke="#A15B21" stroke-width="4" stroke-linecap="round"/>
+<line x1="465" y1="404.8159" x2="760" y2="458.1747" stroke="#A15B21" stroke-width="4" stroke-linecap="round"/>
+<circle cx="170.00" cy="382.73" r="7" fill="#A15B21"/>
+<text x="170" y="367.73404000000005" font-size="19" fill="#A15B21" text-anchor="middle" font-weight="600">0.121</text>
+<circle cx="465.00" cy="404.82" r="7" fill="#A15B21"/>
+<text x="465" y="389.8159" font-size="19" fill="#A15B21" text-anchor="middle" font-weight="600">0.105</text>
+<circle cx="760.00" cy="458.17" r="7" fill="#A15B21"/>
+<text x="760" y="443.1747" font-size="19" fill="#A15B21" text-anchor="middle" font-weight="600">0.065</text>
+<line x1="850" y1="336" x2="894" y2="336" stroke="#A15B21" stroke-width="4" stroke-linecap="round"/>
+<circle cx="872.00" cy="336.00" r="6" fill="#A15B21"/>
+<text x="910" y="344" font-size="21" fill="#132D42" text-anchor="start" font-weight="400">低场输入</text>
+<line x1="50" y1="606" x2="1110" y2="606" stroke="#E5EEEF" stroke-width="2" stroke-linecap="round"/>
+<text x="50" y="649" font-size="19" fill="#46647B" text-anchor="start" font-weight="400">位移为四个面内方向的均值。相关差同时受头位和配准影响，不能换算成解剖细节恢复百分比。</text>
+</g></svg>

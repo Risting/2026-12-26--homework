@@ -1,0 +1,65 @@
+{
+  "draws": 1,
+  "methods": [
+    "A",
+    "D",
+    "M",
+    "C3",
+    "S3",
+    "R3",
+    "reg",
+    "flow",
+    "ddim",
+    "bridge",
+    "resreg",
+    "resflow",
+    "pyr_ind",
+    "pyr_ar"
+  ],
+  "sampler": "DDIM / Brownian / Euler",
+  "seed_base": 373,
+  "selection": {
+    "best_single": "S3",
+    "candidates": {
+      "S3_25_R3": {
+        "R3": 0.75,
+        "S3": 0.25
+      },
+      "S3_50_R3": {
+        "R3": 0.5,
+        "S3": 0.5
+      },
+      "S3_50_resreg": {
+        "S3": 0.5,
+        "resreg": 0.5
+      },
+      "S3_75_R3": {
+        "R3": 0.25,
+        "S3": 0.75
+      }
+    },
+    "choice": "S3_50_resreg",
+    "validation_subjects": 3,
+    "weights": {
+      "S3": 0.5,
+      "resreg": 0.5
+    }
+  },
+  "steps": {
+    "A": 1,
+    "C3": 1,
+    "D": 1,
+    "M": 1,
+    "R3": 1,
+    "S3": 1,
+    "bridge": 4,
+    "ddim": 4,
+    "flow": 4,
+    "pyr_ar": 4,
+    "pyr_ind": 4,
+    "reg": 1,
+    "resflow": 4,
+    "resreg": 1
+  },
+  "torch": "2.14.0+cu130"
+}
