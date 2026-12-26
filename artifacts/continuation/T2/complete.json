@@ -1,0 +1,24 @@
+{
+  "best": {
+    "epoch": 28,
+    "steps": 137,
+    "samples": 548,
+    "loss": 2.3632588386535645,
+    "l1": 0.023632589727640152,
+    "adv": 0.0,
+    "perc": 0.0,
+    "struct": 0.0,
+    "disc": 0.0,
+    "ssim": 0.42044344624693314,
+    "mae": 0.09754156424310106,
+    "psnr": 16.482835148031228,
+    "peak_mib": 1383.7,
+    "seconds": 2.056
+  },
+  "start": 10,
+  "end": 30,
+  "stop": "budget",
+  "added_steps": 2740,
+  "seconds": 54.615,
+  "best_hash": "dddcce823ee59945efc44adcddef09d96c16bf1da1f0fe8dad30ef47b94897d2"
+}

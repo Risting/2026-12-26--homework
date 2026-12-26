@@ -1,0 +1,37 @@
+Resume D 20 lr 0.0001 base best SSIM 0.43727625330166725
+D 22/40 loss=6.93460 val_ssim=0.435189 val_mae=0.093218 stale=2
+D 24/40 loss=6.81966 val_ssim=0.439330 val_mae=0.092082 stale=0
+D 26/40 loss=6.72701 val_ssim=0.440721 val_mae=0.092236 stale=0
+D 28/40 loss=6.64605 val_ssim=0.442189 val_mae=0.091967 stale=0
+D 30/40 loss=6.56185 val_ssim=0.441211 val_mae=0.092561 stale=2
+D 32/40 loss=6.46392 val_ssim=0.441533 val_mae=0.092324 stale=4
+D 34/40 loss=6.42453 val_ssim=0.441310 val_mae=0.092872 stale=6
+Finished D {'best': {'epoch': 28, 'steps': 137, 'samples': 548, 'loss': 6.646049976348877, 'l1': 0.022889643907546997, 'adv': 0.0, 'perc': 0.0, 'struct': 0.4357084035873413, 'disc': 0.0, 'ssim': 0.4421891362568347, 'mae': 0.09196655001622767, 'psnr': 17.432631659497524, 'peak_mib': 1383.7, 'seconds': 1.323}, 'start': 20, 'end': 34, 'stop': 'plateau', 'added_steps': 1918, 'seconds': 44.428, 'best_hash': '705bed4c43635d9d4f839d9c191a23c78cb09af25d77cdd20b21fa9c42d930bf'}
+Resume A 20 lr 0.0001 base best SSIM 0.4132691983350402
+A 22/40 loss=2.40512 val_ssim=0.413015 val_mae=0.092078 stale=2
+A 24/40 loss=2.36336 val_ssim=0.416114 val_mae=0.091004 stale=0
+A 26/40 loss=2.34718 val_ssim=0.418687 val_mae=0.091344 stale=0
+A 28/40 loss=2.30933 val_ssim=0.420139 val_mae=0.091120 stale=0
+A 30/40 loss=2.28282 val_ssim=0.420762 val_mae=0.091068 stale=2
+A 32/40 loss=2.24422 val_ssim=0.423477 val_mae=0.090678 stale=0
+A 34/40 loss=2.23094 val_ssim=0.422437 val_mae=0.091005 stale=2
+A 36/40 loss=2.19987 val_ssim=0.427120 val_mae=0.091691 stale=0
+A 38/40 loss=2.18299 val_ssim=0.426794 val_mae=0.090930 stale=2
+A 40/40 loss=2.17453 val_ssim=0.426789 val_mae=0.091094 stale=4
+Finished A {'best': {'epoch': 38, 'steps': 137, 'samples': 548, 'loss': 2.182986259460449, 'l1': 0.021829858422279358, 'adv': 0.0, 'perc': 0.0, 'struct': 0.0, 'disc': 0.0, 'ssim': 0.42679392248514797, 'mae': 0.09092975054066804, 'psnr': 17.52996893131089, 'peak_mib': 2006.4, 'seconds': 2.057}, 'start': 20, 'end': 40, 'stop': 'budget', 'added_steps': 2740, 'seconds': 57.069, 'best_hash': '04c77f9be78bc278e53fca5effe72dfa1ecc7f6b5a8b7479ec14fb08d81de42c'}
+Resume T2 10 lr 5e-05 base best SSIM 0.3992091688519854
+T2 12/30 loss=2.75604 val_ssim=0.398397 val_mae=0.103577 stale=2
+T2 14/30 loss=2.68661 val_ssim=0.401995 val_mae=0.102367 stale=0
+T2 16/30 loss=2.62002 val_ssim=0.403720 val_mae=0.101070 stale=0
+T2 18/30 loss=2.59735 val_ssim=0.407252 val_mae=0.101537 stale=0
+T2 20/30 loss=2.51699 val_ssim=0.408481 val_mae=0.101388 stale=0
+T2 22/30 loss=2.49468 val_ssim=0.411126 val_mae=0.099020 stale=0
+T2 24/30 loss=2.44134 val_ssim=0.410331 val_mae=0.099518 stale=2
+T2 26/30 loss=2.38764 val_ssim=0.415077 val_mae=0.099662 stale=0
+T2 28/30 loss=2.36326 val_ssim=0.420443 val_mae=0.097542 stale=0
+T2 30/30 loss=2.31875 val_ssim=0.413375 val_mae=0.102434 stale=2
+Finished T2 {'best': {'epoch': 28, 'steps': 137, 'samples': 548, 'loss': 2.3632588386535645, 'l1': 0.023632589727640152, 'adv': 0.0, 'perc': 0.0, 'struct': 0.0, 'disc': 0.0, 'ssim': 0.42044344624693314, 'mae': 0.09754156424310106, 'psnr': 16.482835148031228, 'peak_mib': 1383.7, 'seconds': 2.056}, 'start': 10, 'end': 30, 'stop': 'budget', 'added_steps': 2740, 'seconds': 54.615, 'best_hash': 'dddcce823ee59945efc44adcddef09d96c16bf1da1f0fe8dad30ef47b94897d2'}
+Frozen D
+Same-test D 28 {'ssim': 0.5095945117073412, 'mae': 0.07825610656255223, 'psnr': 18.921867724411772}
+Same-test A 38 {'ssim': 0.4907925581702466, 'mae': 0.07656495806911894, 'psnr': 19.122395350765274}
+Same-test T2 28 {'ssim': 0.378196199233504, 'mae': 0.10294802896506575, 'psnr': 16.110290664858507}

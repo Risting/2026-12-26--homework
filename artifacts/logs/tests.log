@@ -1,0 +1,13 @@
+test_display_to_ras (test_pipeline.PipelineTest.test_display_to_ras) ... ok
+test_extension_and_tiebreak (test_pipeline.PipelineTest.test_extension_and_tiebreak) ... ok
+test_frozen_subject_split (test_pipeline.PipelineTest.test_frozen_subject_split) ... ok
+test_model_contract_and_restore (test_pipeline.PipelineTest.test_model_contract_and_restore) ... ok
+test_real_input_reproduction (test_pipeline.PipelineTest.test_real_input_reproduction) ... ok
+test_roi_metrics_and_empty_mask (test_pipeline.PipelineTest.test_roi_metrics_and_empty_mask) ... ok
+test_shared_augmentations (test_pipeline.PipelineTest.test_shared_augmentations) ... ok
+test_structure_gradient (test_pipeline.PipelineTest.test_structure_gradient) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.715s
+
+OK

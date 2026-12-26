@@ -1,0 +1,40 @@
+{
+  "stage": "T2",
+  "seq": "T2",
+  "lr": 5e-05,
+  "batch": 4,
+  "seed": 42,
+  "minimum": 8,
+  "cap": 10,
+  "amp": true,
+  "torch": "2.7.1+cu126",
+  "split_sha256": "21642618dd7051e66ac46d6574dc4b14c6e1093385827ab03b8b2309ef7c78da",
+  "cache_sha256": {
+    "sub-HYPE18": "489048b83e40c7f55301396d755e1ec4c90b0c3d465aac86ee74380d28afb3d7",
+    "sub-HYPE10": "4ec3fe7fd5000d2e7757fa510f687f6c960780f1671fc91cf9a6d64f03df0ad3",
+    "sub-HYPE17": "25190a9509fe09ca0c54f92be51409720b794b6e9e64b694b2fdb5061a5fd8ee",
+    "sub-HYPE22": "cc3124f8c60ad65e3784face3b1ffdcc5253c6a6aa5abe0f6a2c26ed8fdd7736",
+    "sub-HYPE16": "f41a6bf7f060714f0774f78ae57522fc2853a14dae081fadf419556248894688",
+    "sub-HYPE15": "099ef6113617a40318747a6e1085bd04628e916fb55f4c1f1d7641c088d5119f",
+    "sub-HYPE07": "d9288bc8f2acab7209001266348e143451ac1aed2317103d3a62d4f87f6bca42",
+    "sub-HYPE06": "1531e8518bca8d5621da041c55106d00edc68708dcd1166720fd03f93772aa05",
+    "sub-HYPE09": "ce4464c96f020bae9363ebc7535b32b209828b6ce3abefe644147e8c18090f91",
+    "sub-HYPE03": "304392383a8ed39056a763278b307e6a8b136e21b37997fb808cc111451d0fa1",
+    "sub-HYPE00": "eb35eda1a927f120f820da793c771be61f16bfa7721c334afb273d601a1a7b51",
+    "sub-HYPE19": "13da8d9c9ca1b29b2db852a3def97df5570450614267dbdba219934d12896a2f",
+    "sub-HYPE12": "f9904790cc4558f95a1c0288e0be748d7a7a31d3fb0a4b492d2ef4a64d8b5fea",
+    "sub-HYPE05": "9211d2ab8d552e2c6a594171640de65cb092bc2e019dfcf05e9f84ee7fe04775",
+    "sub-HYPE11": "376615e78b5077373fc4e129bdcde460bf17c3cdca10aa2d03b27b33e9f2e2c5",
+    "sub-HYPE14": "cdc53aabc8c0a651279bc288a4b782d34bceaf73c9715a7df85021291b167a35",
+    "sub-HYPE21": "39adc94878ce73956414fe4e0d483293d508f601a588d65398ac0aa7f9faaba0",
+    "sub-HYPE02": "bb859e6a718568cbbf3d0a4141441d03962c442c6d2a1770b8ca69da45142e8e",
+    "sub-HYPE04": "2d9ee35df1795f4796f8f85e755ac12eda93b102df09b970b9208c9b36f81a44"
+  },
+  "parent_sha256": "c6be0eae4dc54cd5cec936df44670b26645053feaadce13357d755d6fbb2942e",
+  "losses": {
+    "l1": 100,
+    "adv": 0,
+    "perc": 0,
+    "struct": 0
+  }
+}

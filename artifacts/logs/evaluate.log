@@ -1,0 +1,13 @@
+Frozen validation selection: D {'A': {'epoch': 20, 'ssim': 0.4132691983350402, 'psnr': 17.5717257407906, 'mae': 0.0912121614686937}, 'B': {'epoch': 2, 'ssim': 0.3208595362442852, 'psnr': 16.647228804938322, 'mae': 0.10459967022955187}, 'C': {'epoch': 14, 'ssim': 0.3324325380635556, 'psnr': 16.471559377380743, 'mae': 0.1060108884033787}, 'D': {'epoch': 20, 'ssim': 0.43727625330166725, 'psnr': 17.48541495124959, 'mae': 0.09197822304409074}, 'T2': {'epoch': 10, 'ssim': 0.3992091688519854, 'psnr': 16.192598538588015, 'mae': 0.10215994145590912}}
+Finished T1 I best 0
+Finished T1 A best 20
+Finished T1 B best 2
+Finished T1 C best 14
+Finished T1 D best 20
+Finished T1 A epoch12 12
+Finished T1 B epoch12 12
+Finished T1 C epoch12 12
+Finished T1 D epoch12 12
+Finished T2 I best 0
+Finished T2 T2 best 10
+Verified 44 case scores and 11 group rows. Maximum absolute error: 0.0

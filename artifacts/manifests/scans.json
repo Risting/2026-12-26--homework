@@ -1,0 +1,830 @@
+[
+  {
+    "subject": "sub-HYPE00",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE00/ses-HFC/anat/sub-HYPE00_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE00",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE00/ses-HFC/anat/sub-HYPE00_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE00",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE00/ses-GE/anat/sub-HYPE00_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE00",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE00/ses-GE/anat/sub-HYPE00_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE01",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE01/ses-HFC/anat/sub-HYPE01_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE01",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE01/ses-HFC/anat/sub-HYPE01_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE01",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE01/ses-GE/anat/sub-HYPE01_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE01",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE01/ses-GE/anat/sub-HYPE01_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE02",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE02/ses-HFC/anat/sub-HYPE02_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE02",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE02/ses-HFC/anat/sub-HYPE02_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE02",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE02/ses-GE/anat/sub-HYPE02_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE02",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE02/ses-GE/anat/sub-HYPE02_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE03",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE03/ses-HFC/anat/sub-HYPE03_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE03",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE03/ses-HFC/anat/sub-HYPE03_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE03",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE03/ses-GE/anat/sub-HYPE03_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE03",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE03/ses-GE/anat/sub-HYPE03_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE04",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE04/ses-HFC/anat/sub-HYPE04_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE04",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE04/ses-HFC/anat/sub-HYPE04_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE04",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE04/ses-GE/anat/sub-HYPE04_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE04",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE04/ses-GE/anat/sub-HYPE04_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE05",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE05/ses-HFC/anat/sub-HYPE05_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE05",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE05/ses-HFC/anat/sub-HYPE05_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE05",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE05/ses-GE/anat/sub-HYPE05_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE05",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE05/ses-GE/anat/sub-HYPE05_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE06",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE06/ses-HFC/anat/sub-HYPE06_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE06",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE06/ses-HFC/anat/sub-HYPE06_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE06",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE06/ses-GE/anat/sub-HYPE06_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE06",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE06/ses-GE/anat/sub-HYPE06_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE07",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE07/ses-HFC/anat/sub-HYPE07_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE07",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE07/ses-HFC/anat/sub-HYPE07_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE07",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE07/ses-GE/anat/sub-HYPE07_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE07",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE07/ses-GE/anat/sub-HYPE07_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE08",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE08/ses-HFC/anat/sub-HYPE08_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE08",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE08/ses-HFC/anat/sub-HYPE08_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE08",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE08/ses-GE/anat/sub-HYPE08_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE08",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE08/ses-GE/anat/sub-HYPE08_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE09",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE09/ses-HFC/anat/sub-HYPE09_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE09",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE09/ses-HFC/anat/sub-HYPE09_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE09",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE09/ses-GE/anat/sub-HYPE09_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE09",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE09/ses-GE/anat/sub-HYPE09_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE10",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE10/ses-HFC/anat/sub-HYPE10_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE10",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE10/ses-HFC/anat/sub-HYPE10_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE10",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE10/ses-GE/anat/sub-HYPE10_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE10",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE10/ses-GE/anat/sub-HYPE10_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE11",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE11/ses-HFC/anat/sub-HYPE11_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE11",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE11/ses-HFC/anat/sub-HYPE11_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE11",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE11/ses-GE/anat/sub-HYPE11_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE11",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE11/ses-GE/anat/sub-HYPE11_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE12",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE12/ses-HFC/anat/sub-HYPE12_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE12",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE12/ses-HFC/anat/sub-HYPE12_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE12",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE12/ses-GE/anat/sub-HYPE12_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE12",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE12/ses-GE/anat/sub-HYPE12_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE13",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE13/ses-HFC/anat/sub-HYPE13_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE13",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE13/ses-HFC/anat/sub-HYPE13_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE13",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE13/ses-GE/anat/sub-HYPE13_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE13",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE13/ses-GE/anat/sub-HYPE13_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE14",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE14/ses-HFC/anat/sub-HYPE14_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE14",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE14/ses-HFC/anat/sub-HYPE14_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE14",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE14/ses-GE/anat/sub-HYPE14_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE14",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE14/ses-GE/anat/sub-HYPE14_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE15",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE15/ses-HFC/anat/sub-HYPE15_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE15",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE15/ses-HFC/anat/sub-HYPE15_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE15",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE15/ses-GE/anat/sub-HYPE15_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE15",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE15/ses-GE/anat/sub-HYPE15_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE16",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE16/ses-HFC/anat/sub-HYPE16_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE16",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE16/ses-HFC/anat/sub-HYPE16_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE16",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE16/ses-GE/anat/sub-HYPE16_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE16",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE16/ses-GE/anat/sub-HYPE16_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE17",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE17/ses-HFC/anat/sub-HYPE17_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE17",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE17/ses-HFC/anat/sub-HYPE17_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE17",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE17/ses-GE/anat/sub-HYPE17_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE17",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE17/ses-GE/anat/sub-HYPE17_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE18",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE18/ses-HFC/anat/sub-HYPE18_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE18",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE18/ses-HFC/anat/sub-HYPE18_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE18",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE18/ses-GE/anat/sub-HYPE18_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE18",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE18/ses-GE/anat/sub-HYPE18_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE19",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE19/ses-HFC/anat/sub-HYPE19_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE19",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE19/ses-HFC/anat/sub-HYPE19_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE19",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE19/ses-GE/anat/sub-HYPE19_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE19",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE19/ses-GE/anat/sub-HYPE19_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE20",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE20/ses-HFC/anat/sub-HYPE20_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE20",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE20/ses-HFC/anat/sub-HYPE20_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE20",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE20/ses-GE/anat/sub-HYPE20_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE20",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE20/ses-GE/anat/sub-HYPE20_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE21",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE21/ses-HFC/anat/sub-HYPE21_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE21",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE21/ses-HFC/anat/sub-HYPE21_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE21",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE21/ses-GE/anat/sub-HYPE21_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE21",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE21/ses-GE/anat/sub-HYPE21_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE22",
+    "session": "HFC",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE22/ses-HFC/anat/sub-HYPE22_ses-HFC_acq-axi_T1w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE22",
+    "session": "HFC",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE22/ses-HFC/anat/sub-HYPE22_ses-HFC_acq-axi_T2w.nii.gz",
+    "field_raw": 0.006,
+    "field_T": 0.064,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE22",
+    "session": "GE",
+    "seq": "T1",
+    "file": "../KCL/sub-HYPE22/ses-GE/anat/sub-HYPE22_ses-GE_acq-MPRAGE_T1w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  },
+  {
+    "subject": "sub-HYPE22",
+    "session": "GE",
+    "seq": "T2",
+    "file": "../KCL/sub-HYPE22/ses-GE/anat/sub-HYPE22_ses-GE_T2w.nii.gz",
+    "field_raw": 3,
+    "field_T": 3,
+    "source": "https://github.com/OpenNeuroDatasets/ds006557"
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "original": "5463214bc835f2af1dff57fe622c689584500aecbac6259ae2e020cd5cf86497",
+  "start_epoch": 40,
+  "limit": 100,
+  "source": "artifacts/continuation/A",
+  "config": {
+    "stage": "A",
+    "seq": "T1",
+    "lr": 0.0001,
+    "batch": 4,
+    "seed": 42,
+    "minimum": 12,
+    "cap": 20,
+    "amp": true,
+    "torch": "2.7.1+cu126",
+    "split_sha256": "21642618dd7051e66ac46d6574dc4b14c6e1093385827ab03b8b2309ef7c78da",
+    "cache_sha256": {
+      "sub-HYPE18": "93e9a87d54dcf4e2130ef13cc2715fb414f1d3d3a12d12da85efeb8afabea416",
+      "sub-HYPE10": "beeda58a2859fb65828dd924532dcf961b32dd2bbd845221866fe4e337f2bb3a",
+      "sub-HYPE17": "7e91f87015f4ae68d5fce4ecc6759db8cdc1562a5b2a393ff1c9ce7b08293f52",
+      "sub-HYPE22": "538320806f77f726bfbd4ca0613f8d86cc5090586b3efcc8309abcfcdedde483",
+      "sub-HYPE16": "f5eb1f20052aee2630bc3f5f554d9eada9117f4858049050e264f60d9873147f",
+      "sub-HYPE15": "d9d3eba72d1a698389762011a5f23afd1ed20df31c91ed21a8a8477806cf0bec",
+      "sub-HYPE07": "cc5d3508c8bb3cf7b6e8f7bd2f06dc0235826b09086b7ff4d1f4ef134ef56e2a",
+      "sub-HYPE06": "1de6dc67752af2e038c6cea094419c29baeac723ea4be3138c482832275f1873",
+      "sub-HYPE09": "cfab01046f45708049ade125eaa20b0759b107f0b371796f639f74b22d510b6b",
+      "sub-HYPE03": "df605803ff61531deed96256cce7454d6dc8644e6518366908ff509eecc7b75d",
+      "sub-HYPE00": "19f0cdaf4d8efb1b792bd0a4f4c1ba34439d756787002e77e8d84ddaacf488e6",
+      "sub-HYPE19": "021a6f007a3c529096d0abfc156d200d1bf0658277275323803eb5c7d4a58662",
+      "sub-HYPE12": "10356a8e91feae9a4bd64b0297773e8df5f91dd6511656190f72c8c5d53144c8",
+      "sub-HYPE05": "4f35755f3bd5d5acd77562138ab89d8edff465d5e42e6c34fd27e09b788c2d33",
+      "sub-HYPE11": "3d27af044562f8b6867080adf6415ba4420b8d0268bb8d7f52eec54d1e0e0c67",
+      "sub-HYPE14": "bd6ffe1c3673603b742e3de4cdc3287928347f9a49e0fb542d679270460d6027",
+      "sub-HYPE21": "a4f5e2c9ed4bdd4cb4b05704eb73995724d110d3b3a22c561e23bc231e6e66bb",
+      "sub-HYPE02": "132929b553d2294e2e8457bb1757dcee29f2ebd09a2f1b6389bd1888dabf7e72",
+      "sub-HYPE04": "b8050ad89172a151941b4512d9f2977e7c13163610e321dcd7f708b539ea70db"
+    },
+    "parent_sha256": "64d4503e35fd9185971a822c93cb78f8d7dcdffcdf4104be5e2bf1dd46269a4a",
+    "losses": {
+      "l1": 100,
+      "adv": 0,
+      "perc": 0,
+      "struct": 0
+    }
+  }
+}

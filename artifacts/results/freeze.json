@@ -1,0 +1,48 @@
+{
+  "winner": "D",
+  "validation": {
+    "A": {
+      "epoch": 20,
+      "ssim": 0.4132691983350402,
+      "psnr": 17.5717257407906,
+      "mae": 0.0912121614686937
+    },
+    "B": {
+      "epoch": 2,
+      "ssim": 0.3208595362442852,
+      "psnr": 16.647228804938322,
+      "mae": 0.10459967022955187
+    },
+    "C": {
+      "epoch": 14,
+      "ssim": 0.3324325380635556,
+      "psnr": 16.471559377380743,
+      "mae": 0.1060108884033787
+    },
+    "D": {
+      "epoch": 20,
+      "ssim": 0.43727625330166725,
+      "psnr": 17.48541495124959,
+      "mae": 0.09197822304409074
+    },
+    "T2": {
+      "epoch": 10,
+      "ssim": 0.3992091688519854,
+      "psnr": 16.192598538588015,
+      "mae": 0.10215994145590912
+    }
+  },
+  "sha256": {
+    "artifacts/runs/A/best.pth": "c6be0eae4dc54cd5cec936df44670b26645053feaadce13357d755d6fbb2942e",
+    "artifacts/runs/A/epoch12.pth": "ab32da0b1ef6b6aedb685bf95860c44360f613eaa8fccc793604d556b755c8a7",
+    "artifacts/runs/B/best.pth": "bbc7471898287a4a30736c5b80218ffc55e5d9239e04dff1337a243f671e1e75",
+    "artifacts/runs/B/epoch12.pth": "6c102ea03e11d44e5daa2045e8b90954c766179885385f2e5584886d7689c632",
+    "artifacts/runs/C/best.pth": "181c668ce20797552b76e8027abee383c8c986a801170626223bc101889a0b03",
+    "artifacts/runs/C/epoch12.pth": "50e78e697c1a667ff571dffc531c170a6793ac5304b4d5d86ce8d188abb4026f",
+    "artifacts/runs/D/best.pth": "dd86c38ff74bba82ee200a1449f10dd60e1348ba6af6e876e94c8ec58081a854",
+    "artifacts/runs/D/epoch12.pth": "da21d1dfa9f946f280b51b6e7c6fa113b51506539b9d060c98173aabbb7d414b",
+    "artifacts/runs/T2/best.pth": "b3703be84c15c8647c0ece6a9d099292eeb5aaabd4cc0c4456319ba709116459"
+  },
+  "split_sha256": "21642618dd7051e66ac46d6574dc4b14c6e1093385827ab03b8b2309ef7c78da",
+  "rule": "T1 validation mean SSIM within 0.001 of maximum, then lower MAE, then higher PSNR."
+}

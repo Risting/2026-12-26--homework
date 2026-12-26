@@ -1,0 +1,78 @@
+{
+  "winner": "D",
+  "selection": {
+    "D": {
+      "best": {
+        "epoch": 28,
+        "steps": 137,
+        "samples": 548,
+        "loss": 6.646049976348877,
+        "l1": 0.022889643907546997,
+        "adv": 0.0,
+        "perc": 0.0,
+        "struct": 0.4357084035873413,
+        "disc": 0.0,
+        "ssim": 0.4421891362568347,
+        "mae": 0.09196655001622767,
+        "psnr": 17.432631659497524,
+        "peak_mib": 1383.7,
+        "seconds": 1.323
+      },
+      "start": 20,
+      "end": 34,
+      "stop": "plateau",
+      "added_steps": 1918,
+      "seconds": 44.428,
+      "best_hash": "705bed4c43635d9d4f839d9c191a23c78cb09af25d77cdd20b21fa9c42d930bf"
+    },
+    "A": {
+      "best": {
+        "epoch": 38,
+        "steps": 137,
+        "samples": 548,
+        "loss": 2.182986259460449,
+        "l1": 0.021829858422279358,
+        "adv": 0.0,
+        "perc": 0.0,
+        "struct": 0.0,
+        "disc": 0.0,
+        "ssim": 0.42679392248514797,
+        "mae": 0.09092975054066804,
+        "psnr": 17.52996893131089,
+        "peak_mib": 2006.4,
+        "seconds": 2.057
+      },
+      "start": 20,
+      "end": 40,
+      "stop": "budget",
+      "added_steps": 2740,
+      "seconds": 57.069,
+      "best_hash": "04c77f9be78bc278e53fca5effe72dfa1ecc7f6b5a8b7479ec14fb08d81de42c"
+    },
+    "T2": {
+      "best": {
+        "epoch": 28,
+        "steps": 137,
+        "samples": 548,
+        "loss": 2.3632588386535645,
+        "l1": 0.023632589727640152,
+        "adv": 0.0,
+        "perc": 0.0,
+        "struct": 0.0,
+        "disc": 0.0,
+        "ssim": 0.42044344624693314,
+        "mae": 0.09754156424310106,
+        "psnr": 16.482835148031228,
+        "peak_mib": 1383.7,
+        "seconds": 2.056
+      },
+      "start": 10,
+      "end": 30,
+      "stop": "budget",
+      "added_steps": 2740,
+      "seconds": 54.615,
+      "best_hash": "dddcce823ee59945efc44adcddef09d96c16bf1da1f0fe8dad30ef47b94897d2"
+    }
+  },
+  "rule": "Validation only. SSIM within .001, then MAE and PSNR."
+}
