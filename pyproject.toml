@@ -1,0 +1,12 @@
+[project]
+name = "kcl-mri"
+version = "1.0.0"
+description = "Paired 64 mT to 3 T KCL brain MRI synthesis"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "numpy==2.4.6", "scipy==1.17.1", "nibabel==5.5.0", "scikit-image==0.26.0",
+  "matplotlib==3.10.9", "pillow==13.0.0", "torch==2.7.1", "torchvision==0.22.1"
+]
+
+[tool.uv]
+package = false

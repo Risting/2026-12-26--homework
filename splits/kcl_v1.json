@@ -1,0 +1,31 @@
+{
+  "train": [
+    "sub-HYPE18",
+    "sub-HYPE10",
+    "sub-HYPE17",
+    "sub-HYPE22",
+    "sub-HYPE16",
+    "sub-HYPE15",
+    "sub-HYPE07",
+    "sub-HYPE06",
+    "sub-HYPE09",
+    "sub-HYPE03",
+    "sub-HYPE00",
+    "sub-HYPE19",
+    "sub-HYPE12",
+    "sub-HYPE05",
+    "sub-HYPE11",
+    "sub-HYPE14"
+  ],
+  "val": [
+    "sub-HYPE21",
+    "sub-HYPE02",
+    "sub-HYPE04"
+  ],
+  "test": [
+    "sub-HYPE20",
+    "sub-HYPE01",
+    "sub-HYPE13",
+    "sub-HYPE08"
+  ]
+}
