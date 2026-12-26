@@ -1,3 +1,28 @@
+# 跨场强脑磁共振图像合成
+
+本仓库收录两组相互衔接的课程实验。两组沿用同一份 [KCL 受试者划分](splits/kcl_v1.json)，请分别阅读各自的训练与选型规则。
+
+| 研究问题 | 阅读与汇报 | 复现与复核 |
+|---|---|---|
+| 原版实验 · 单层 U-Net 的四种损失对 T1、T2 有何影响？ | [原版报告](artifacts/epoch100/submission/KCL-MRI-report-100epochs.pdf) · [原版 PPT](artifacts/epoch100/submission/KCL-MRI-slides-100epochs.pptx) | [100 轮复现指南](RUN100.md) · [原版实验说明](docs/实验说明.md) |
+| T1 扩展 · 真实邻层、生成路径和跨设备预训练能保留多少个体信息？ | [扩展报告](extensions/subject-fidelity/REPORT.md) · [12 页 PPT](extensions/subject-fidelity/slides/briefing.pptx) · [在线阅读 PDF](extensions/subject-fidelity/slides/briefing.pdf) | [实验目录](extensions/subject-fidelity/) · [原始数值与字段](extensions/subject-fidelity/raw/) · [输入清单](extensions/subject-fidelity/data/) · [完整复跑](extensions/subject-fidelity/REPRODUCE.md) |
+
+## 先复核扩展结果
+
+在仓库根目录执行以下命令。只需 Python 3.9 或更新版本的标准库，无需下载医学影像或安装训练环境。
+
+```bash
+python3 extensions/subject-fidelity/verify.py
+```
+
+- [KCL 既有测试集](extensions/subject-fidelity/tables/test.csv)中，将重复的中心层换成真实邻层，平均 SSIM 从 0.5221 提高到 0.5574，4 人均提高。验证集选定的融合方案取得 0.5622，但相对三层模型只有 2 人的 SSIM 进一步提高。
+- [北邮 0.2 T 留一实验](extensions/subject-fidelity/tables/transfer.csv)中，预训练后微调相对从头训练提高了 0.0407 SSIM，10 人中 9 人提高。
+- [Leiden 外部对照](extensions/subject-fidelity/tables/external_processed.csv)使用经过高场掩膜处理的衍生数据，完整掩膜下三层模型的 MAE 高于低场输入。三组数据分别评价，均未使用本组自采影像。
+
+以下保留原版实验说明、权重位置和历史入口。扩展实验的新增文件集中于 [extensions/subject-fidelity](extensions/subject-fidelity/)，不改变原有运行目录。
+
+---
+
 # 超低场至高场脑磁共振图像合成
 
 本实验基于 KCL 的 23 名健康成人配对影像，比较四种损失函数对 **64 mT 至 3 T** 脑 MRI 重建的影响。固定受试者划分和单通道 U-Net，四种 T1 方法分别训练 100 轮，另对 T2 影像微调 100 轮。

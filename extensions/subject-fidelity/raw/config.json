@@ -1,0 +1,334 @@
+{
+  "1-A": {
+    "adam_betas": [
+      0.5,
+      0.999
+    ],
+    "arm": "A",
+    "batch": 4,
+    "epochs": 100,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "parameters": 54408385,
+    "seed": 42,
+    "torch": "2.14.0+cu130"
+  },
+  "1-D": {
+    "adam_betas": [
+      0.5,
+      0.999
+    ],
+    "arm": "D",
+    "batch": 4,
+    "epochs": 100,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "parameters": 54408385,
+    "seed": 42,
+    "torch": "2.14.0+cu130"
+  },
+  "1-F": {
+    "adam_betas": [
+      0.5,
+      0.999
+    ],
+    "arm": "F",
+    "batch": 4,
+    "epochs": 100,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "parameters": 54408385,
+    "seed": 42,
+    "torch": "2.14.0+cu130"
+  },
+  "1-L": {
+    "adam_betas": [
+      0.5,
+      0.999
+    ],
+    "arm": "L",
+    "batch": 4,
+    "epochs": 100,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "parameters": 54408385,
+    "seed": 42,
+    "torch": "2.14.0+cu130"
+  },
+  "1-M": {
+    "adam_betas": [
+      0.5,
+      0.999
+    ],
+    "arm": "M",
+    "batch": 4,
+    "epochs": 100,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "parameters": 54408385,
+    "seed": 42,
+    "torch": "2.14.0+cu130"
+  },
+  "1-W": {
+    "adam_betas": [
+      0.5,
+      0.999
+    ],
+    "arm": "W",
+    "batch": 4,
+    "epochs": 10,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0002,
+    "parameters": 54408385,
+    "seed": 42,
+    "torch": "2.14.0+cu130"
+  },
+  "2-C3": {
+    "adam_betas": [
+      0.5,
+      0.999
+    ],
+    "arm": "C3",
+    "batch": 4,
+    "epochs": 100,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "parameters": 54410433,
+    "seed": 42,
+    "torch": "2.2.0+cu118"
+  },
+  "2-D": {
+    "adam_betas": [
+      0.5,
+      0.999
+    ],
+    "arm": "D",
+    "batch": 4,
+    "epochs": 100,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "parameters": 54408385,
+    "seed": 42,
+    "torch": "2.2.0+cu118"
+  },
+  "2-M": {
+    "adam_betas": [
+      0.5,
+      0.999
+    ],
+    "arm": "M",
+    "batch": 4,
+    "epochs": 100,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "parameters": 54408385,
+    "seed": 42,
+    "torch": "2.2.0+cu118"
+  },
+  "2-N": {
+    "adam_betas": [
+      0.5,
+      0.999
+    ],
+    "arm": "N",
+    "batch": 4,
+    "epochs": 100,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "parameters": 904201,
+    "seed": 42,
+    "torch": "2.2.0+cu118"
+  },
+  "2-R": {
+    "adam_betas": [
+      0.5,
+      0.999
+    ],
+    "arm": "R",
+    "batch": 4,
+    "epochs": 100,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "parameters": 1960441,
+    "seed": 42,
+    "torch": "2.2.0+cu118"
+  },
+  "2-R3": {
+    "adam_betas": [
+      0.5,
+      0.999
+    ],
+    "arm": "R3",
+    "batch": 4,
+    "epochs": 100,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "parameters": 1960873,
+    "seed": 42,
+    "torch": "2.2.0+cu118"
+  },
+  "2-S3": {
+    "adam_betas": [
+      0.5,
+      0.999
+    ],
+    "arm": "S3",
+    "batch": 4,
+    "epochs": 100,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "parameters": 54410433,
+    "seed": 42,
+    "torch": "2.2.0+cu118"
+  },
+  "2-W": {
+    "adam_betas": [
+      0.5,
+      0.999
+    ],
+    "arm": "W",
+    "batch": 4,
+    "epochs": 10,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0002,
+    "parameters": 54408385,
+    "seed": 42,
+    "torch": "2.2.0+cu118"
+  },
+  "extend-bridge": {
+    "arm": "bridge",
+    "batch": 4,
+    "betas": [
+      0.5,
+      0.999
+    ],
+    "epochs": 64,
+    "eval_seed": 373,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "nfe": 4,
+    "parameters": 1961953,
+    "seed": 42,
+    "steps": 4,
+    "torch": "2.2.0+cu118"
+  },
+  "extend-ddim": {
+    "arm": "ddim",
+    "batch": 4,
+    "betas": [
+      0.5,
+      0.999
+    ],
+    "epochs": 64,
+    "eval_seed": 373,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "nfe": 4,
+    "parameters": 1961953,
+    "seed": 42,
+    "steps": 4,
+    "torch": "2.2.0+cu118"
+  },
+  "extend-flow": {
+    "arm": "flow",
+    "batch": 4,
+    "betas": [
+      0.5,
+      0.999
+    ],
+    "epochs": 64,
+    "eval_seed": 373,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "nfe": 4,
+    "parameters": 1961953,
+    "seed": 42,
+    "steps": 4,
+    "torch": "2.2.0+cu118"
+  },
+  "extend-pyr_ar": {
+    "arm": "pyr_ar",
+    "batch": 4,
+    "betas": [
+      0.5,
+      0.999
+    ],
+    "epochs": 64,
+    "eval_seed": 373,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "nfe": 13,
+    "parameters": 1961953,
+    "seed": 42,
+    "steps": 4,
+    "torch": "2.14.0+cu130"
+  },
+  "extend-pyr_ind": {
+    "arm": "pyr_ind",
+    "batch": 4,
+    "betas": [
+      0.5,
+      0.999
+    ],
+    "epochs": 64,
+    "eval_seed": 373,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "nfe": 13,
+    "parameters": 1961953,
+    "seed": 42,
+    "steps": 4,
+    "torch": "2.14.0+cu130"
+  },
+  "extend-reg": {
+    "arm": "reg",
+    "batch": 4,
+    "betas": [
+      0.5,
+      0.999
+    ],
+    "epochs": 64,
+    "eval_seed": 373,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "nfe": 1,
+    "parameters": 1961953,
+    "seed": 42,
+    "steps": 1,
+    "torch": "2.2.0+cu118"
+  },
+  "extend-resflow": {
+    "arm": "resflow",
+    "batch": 4,
+    "betas": [
+      0.5,
+      0.999
+    ],
+    "epochs": 64,
+    "eval_seed": 373,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "nfe": 5,
+    "parameters": 1961953,
+    "seed": 42,
+    "steps": 4,
+    "torch": "2.14.0+cu130"
+  },
+  "extend-resreg": {
+    "arm": "resreg",
+    "batch": 4,
+    "betas": [
+      0.5,
+      0.999
+    ],
+    "epochs": 64,
+    "eval_seed": 373,
+    "foreground": 0.2880193591117859,
+    "lr": 0.0001,
+    "nfe": 2,
+    "parameters": 1961953,
+    "seed": 42,
+    "steps": 1,
+    "torch": "2.14.0+cu130"
+  }
+}
