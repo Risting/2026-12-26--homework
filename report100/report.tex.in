@@ -1,0 +1,306 @@
+% !TeX program = xelatex
+% Template values are read from experiment artefacts by make_report.py.
+\documentclass[UTF8,fontset=fandol,a4paper,zihao=-4]{ctexart}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=24mm,headheight=23pt,headsep=8mm,footskip=12mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,array,booktabs,tabularx,caption,fancyhdr,tikz}
+\usepackage{pdflscape}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage[colorlinks=true,allcolors=tealink,bookmarksnumbered=true,unicode]{hyperref}
+\setmainfont{texgyrepagella-regular.otf}[BoldFont=texgyrepagella-bold.otf,ItalicFont=texgyrepagella-italic.otf]
+\setsansfont{texgyreheros-regular.otf}[BoldFont=texgyreheros-bold.otf]
+\hypersetup{pdftitle={超低场至高场脑磁共振图像合成的损失函数比较},pdfsubject={KCL 公开配对影像研究},pdfauthor={},pdfcreator={}}
+\definecolor{ink}{HTML}{152E3B}
+\definecolor{muted}{HTML}{455D67}
+\definecolor{teal}{HTML}{18597A}
+\definecolor{tealink}{HTML}{1A516A}
+\definecolor{line}{HTML}{ACBEC4}
+\definecolor{green}{HTML}{008267}
+\definecolor{paper}{HTML}{F0F5F8}
+\definecolor{amber}{HTML}{B75828}
+\definecolor{blue}{HTML}{533F87}
+\newcommand{\lbl}[1]{{\sffamily\bfseries\color{teal}#1}}
+\newcommand{\topic}[3]{\clearpage\pdfbookmark[1]{#2}{sec#1}%
+  \noindent{\sffamily\bfseries\color{teal}\fontsize{10}{13}\selectfont #1\quad\textbar\quad #3\par}
+  \vspace{1.5mm}\noindent{\sffamily\bfseries\color{ink}\fontsize{20}{27}\selectfont #2\par}\vspace{2mm}}
+\newcommand{\subtopic}[1]{\par\vspace{3.1mm}\noindent{\sffamily\bfseries\color{teal}\fontsize{13}{18}\selectfont #1\par}\nopagebreak\vspace{0.5mm}}
+\newcommand{\quotebox}[2]{\par\vspace{2mm}\noindent\begingroup\setlength{\fboxsep}{3.6mm}\colorbox{paper}{\parbox{\dimexpr\linewidth-2\fboxsep}{\fontsize{10.6}{17.2}\selectfont\lbl{#1}\enspace #2}}\endgroup\par}
+\newcommand{\desc}[1]{\par\noindent{\color{muted}\fontsize{10.3}{16.3}\selectfont #1\par}}
+\newcommand{\figcap}[2]{\par\nobreak\vspace{1mm}\noindent{\fontsize{9.85}{15.2}\selectfont\color{muted}\lbl{图 #1}\enspace #2\par}}
+\newcommand{\tblcap}[2]{\par\vspace{2.2mm}\noindent{\sffamily\fontsize{10.2}{15.5}\selectfont\color{ink}\lbl{表 #1}\enspace #2\par}\nobreak}
+\newcommand{\fig}[2]{\par\vspace{1.1mm}\noindent\makebox[\linewidth][c]{\includegraphics[height=#2,width=\linewidth,keepaspectratio]{#1}}\par}
+\newcommand{\tabsetup}{\setlength{\parindent}{0pt}\fontsize{10.65}{14.8}\selectfont\renewcommand{\arraystretch}{1.28}\setlength{\tabcolsep}{4pt}}
+\newcommand{\refno}[1]{\textsuperscript{\color{teal}[#1]}}
+\newcommand{\entry}[3]{\par{\fontsize{9.9}{14}\selectfont\setlength{\parindent}{0pt}\hangindent=7mm\hangafter=1\makebox[7mm][l]{\lbl{[#1]}}\href{#2}{#3}\par}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{Z}{>{\raggedleft\arraybackslash}X}
+\newcommand{\eg}[1]{\textsf{\textbf{#1}}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\fontsize{9.3}{12}\selectfont\color{muted}KCL 公开配对数据\hspace{4mm}\textbar\hspace{4mm}100 轮实验}
+\fancyhead[R]{\sffamily\fontsize{9.3}{12}\selectfont\color{teal}超低场脑磁共振图像合成}
+\fancyfoot[L]{\sffamily\fontsize{9}{12}\selectfont\color{muted}OpenNeuro\quad ds006557}
+\fancyfoot[R]{\sffamily\fontsize{9.5}{12}\selectfont\color{teal}\thepage\quad/\quad 12}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{line}\leaders\hrule height 0.45pt\hfill}}
+\linespread{1.01}
+\setlength{\parindent}{2em}\setlength{\parskip}{2.7pt}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}\color{ink}\fontsize{11.6}{19.4}\selectfont
+
+
+\thispagestyle{empty}
+\pdfbookmark[1]{题名与摘要}{front}
+\noindent{\sffamily\bfseries\color{teal}医学影像研究}\hfill{\sffamily\small KCL 公开数据\quad 100 轮实验}\par
+\noindent{\color{teal}\rule{\linewidth}{1.2pt}}\par
+\vspace{8mm}
+\noindent{\sffamily\bfseries\fontsize{24}{34}\selectfont 超低场至高场脑磁共振图像合成中\\不同损失函数的比较研究\par}
+\vspace{3mm}
+\noindent{\sffamily\color{teal}\fontsize{14}{20}\selectfont 基于 64\,mT 与 3\,T 配对影像的受试者级分析\par}
+\vspace{5mm}
+\noindent{\sffamily\fontsize{11}{16}\selectfont OpenNeuro\quad ds006557\hfill 23 名受试者\quad 92 个三维体数据}\par
+\vspace{9mm}
+\begingroup\setlength{\parskip}{5.5pt}\fontsize{11.8}{20.5}\selectfont
+\subtopic{摘要}
+\noindent\lbl{目的}\enspace 研究不同损失函数对超低场脑磁共振图像合成质量的影响，比较像素重建、条件对抗、感知特征和局部结构相似性约束的作用，分析训练轮数与验证集模型选择对结果的影响。
+
+\noindent\lbl{方法}\enspace 纳入伦敦国王学院公开数据集中的 23 名健康成人。将同日采集的两种场强影像刚性配准，建立轴位配对切片。按受试者划分训练集、验证集和测试集，人数分别为 16、3 和 4。T1 加权影像采用相同的 U-Net 生成器与共同初始权重，在四种损失函数下分别训练 100 轮。T2 加权影像采用迁移学习，微调 100 轮。分别评估第 100 轮模型与验证集选定模型，按受试者汇总峰值信噪比、结构相似性指数与平均绝对误差。
+
+\noindent\lbl{结果}\enspace <<abstract>>
+
+\noindent\lbl{结论}\enspace <<abstract_conclusion>>
+\par\endgroup
+\vfill
+\noindent{\fontsize{10.55}{15}\selectfont\lbl{关键词}\quad 超低场磁共振\quad 跨场强图像合成\quad 条件生成对抗网络\quad 结构相似性}
+
+\topic{01}{研究背景与数据来源}{研究对象}
+\subtopic{研究目的}
+跨场强图像合成旨在学习低场观测与同一解剖区域高场信号之间的条件映射。成像场强、采集序列和空间分辨率均会影响组织对比度\refno{1,2}。在低场采样不足的区域，多个高分辨率信号可能对应近似的观测值，导致合成结果具有不确定性。
+
+本研究以同一受试者的高场扫描为参考，考察不同训练目标对像素误差和结构相似性的影响。主要分析采用 T1 加权影像，T2 加权影像用于评估相同网络在另一种组织对比度下的迁移表现。
+\subtopic{受试者与采集协议}
+研究使用伦敦国王学院（KCL）在 OpenNeuro 发布的 ds006557 配对影像\refno{1,2}。纳入 23 名健康成人，年龄 20 至 69 岁，其中女性 11 人、男性 12 人。所有受试者均在同一天先后接受 GE SIGNA Premier 3\,T 与 Hyperfine Swoop 64\,mT 扫描。每人提供 T1 和 T2 加权影像各一对，共 92 个三维体数据。
+\tblcap{1}{纳入研究的四种采集序列}
+{\tabsetup\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llcrr@{}}
+\toprule 场强 & 序列与方向 & 原始矩阵 & 体素间距（mm）& 体数\\\midrule
+64\,mT & 轴位 T1 & $112\times138\times40$ & $1.6\times1.6\times5$ & 23\\
+3\,T & 矢状位 T1 MPRAGE & $208\times256\times256$ & $1\times1\times1$ & 23\\
+64\,mT & 轴位 T2 & $120\times146\times40$ & $1.5\times1.5\times5$ & 23\\
+3\,T & 矢状位 T2 CUBE & $208\times256\times256$ & $1\times1\times1$ & 23\\\bottomrule
+\end{tabular*}\par}
+\desc{场强依据公开采集协议及设备型号核定。低场部分使用同日扫描子集，不含其他日期的重复采集。}
+\subtopic{数据划分}
+在切片提取前按受试者随机划分数据，两个序列共用同一划分。每位受试者的全部切片只属于一个子集，防止同一解剖结构跨集合重复出现。
+\tblcap{2}{各子集中的受试者数与有效配对切片数}
+{\tabsetup\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule 子集 & 受试者数 & T1 配对切片数 & T2 配对切片数\\\midrule
+<<split>>
+\bottomrule\end{tabular*}\par}
+
+\topic{02}{跨场强影像配准与强度标准化}{数据处理}
+\subtopic{空间对应关系}
+以高场影像为固定图像，将两次扫描的体数据中心对齐，采用包含三个旋转分量和三个位移分量的刚性变换。配准以互信息为目标函数，通过低场与高场的联合灰度分布衡量对应程度，减少组织对比度差异对空间匹配的影响。
+\[
+ \operatorname{MI}(X,Y)=\sum_{u,v}p_{XY}(u,v)
+ \log\frac{p_{XY}(u,v)}{p_X(u)p_Y(v)} .
+\]
+采用 32 级灰度联合直方图估计互信息，在两个平滑尺度上依次优化变换参数。初次估计的旋转向量模长超过 $25^\circ$ 时，限制各旋转分量在 $\pm20^\circ$、各平移分量在 $\pm40$\,mm 内并重新估计。最终以低场实际轴位层中心为基准，将配准后的高场信号线性插值到同一平面。
+\tblcap{3}{配准质量的群体统计，每种序列均包含 23 对影像}
+{\tabsetup\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule 序列 & 初始互信息 & 配准后互信息 & 前景 Dice & 视野覆盖率\\\midrule
+<<qc>>
+\bottomrule\end{tabular*}\par}
+\desc{表中数值为受试者中位数。覆盖率表示低场前景内具有高场采样支持的体素比例。前景 Dice 衡量头部轮廓重叠程度，无法独立反映颅内细小结构的配准精度。}
+\subtopic{去噪与强度变换}
+低场图像采用逐层非局部均值去噪。两种场强分别通过强度阈值、最大连通域及形态学闭运算提取头部前景。强度标准化使用各自三维前景内的均值 $\mu$ 和标准差 $\sigma$，前景外信号置零。
+\[
+ I_{\rm norm}=\frac{\operatorname{clip}\big((I-\mu)/\sigma,-3,3\big)+3}{6}.
+\]
+按体数据统一标准化可保留同一体内不同层面的相对灰度差异。低场输入的裁剪中心、保留层号及标准化参数仅由低场观测确定。
+\subtopic{样本定义与增强}
+以低场前景质心确定面内中心，截取 $256\times256$ 像素、间距 1\,mm 的区域，纳入低场前景占比至少为 6\% 的层面。训练时对输入、参考图像与掩膜施加一致的随机仿射变换，旋转范围为 $\pm5^\circ$，双轴平移不超过 4 像素，缩放比例为 0.97 至 1.03。验证和测试使用原始几何位置。
+
+\topic{03}{条件图像生成模型}{网络结构}
+\subtopic{基于编码器与解码器的生成器}
+设 $x$ 表示预处理后的超低场轴位切片，$y$ 表示相应位置的高场参考切片。生成器 $G$ 输出预测图像 $\hat y=G(x)$。四种训练目标共用相同的单通道 U-Net 架构\refno{3}。多尺度跳跃连接将编码阶段的空间特征传递至相同分辨率的解码层，减少下采样引起的位置信息损失。
+\par\vspace{3mm}
+\noindent\makebox[\linewidth][c]{\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\small,
+b/.style={minimum width=37mm,minimum height=8mm,inner sep=0pt,fill=paper,text=ink},
+a/.style={-{Stealth[length=2mm]},thick,color=teal}]
+\foreach \idx/\sc/\ch in {0/256/1,1/128/64,2/64/128,3/32/256,4/16/512}{
+\node[b] (l\idx) at (23,-\idx*11.7) {$\sc^2 \times \ch$};
+\node[b] (r\idx) at (131,-\idx*11.7) {$\sc^2 \times \ch$};
+\ifnum\idx>0
+\pgfmathtruncatemacro{\prev}{\idx-1}
+\draw[a] (l\prev.south)--(l\idx.north);
+\draw[a] (r\idx.north)--(r\prev.south);
+\draw[a,dashed] (l\idx.east)--node[fill=white,text=muted,font=\sffamily\footnotesize]{同尺度特征拼接}(r\idx.west);
+\fi}
+\node[text=teal,font=\sffamily\bfseries] at (23,8) {低场输入};
+\node[text=teal,font=\sffamily\bfseries] at (131,8) {合成输出};
+\node[minimum width=98mm,minimum height=8mm,fill=teal,text=white] (core) at (77,-60) {深层特征\quad $8^2\to4^2\to2^2\to1^2\to2^2\to4^2\to8^2$};
+\draw[a] (l4.south) |- (core.west);
+\draw[a] (core.east) -| (r4.south);
+\end{tikzpicture}}
+\figcap{1}{单通道 U-Net 的编码和解码结构。方块标注空间分辨率与通道数。深层各尺度使用 512 个通道，图中合并显示，省略对应的三处跳跃连接。}
+\subtopic{多尺度特征重建}
+编码器使用八层步长为 2 的 $4\times4$ 卷积，通道数由 64 逐步增加至 512。解码器采用转置卷积恢复空间分辨率，并在部分深层特征上施加丢弃率为 0.5 的随机失活。输出层通过 Sigmoid 函数将强度限定在 $[0,1]$。同一层面的预测只使用该层低场信号，不使用相邻层作为额外输入。
+\subtopic{局部条件判别器}
+条件生成对抗网络采用 PatchGAN 判别器\refno{4}。低场输入分别与实测参考或生成图像进行通道拼接。判别器通过五层卷积产生 $30\times30$ 的局部判别结果，每个位置的理论感受野为 $70\times70$ 像素。局部判别约束训练图像对的纹理分布，推断阶段仅使用生成器。
+
+\topic{04}{重建、对抗与结构约束}{损失函数}
+\subtopic{像素重建与条件对抗}
+像素重建损失定义为参考图像与预测图像在完整训练切片上的平均绝对误差。设 $\mathcal P$ 为全图像素集合，则
+\[
+ \mathcal L_1=\frac{1}{|\mathcal P|}\sum_{i\in\mathcal P}|\hat y_i-y_i|.
+\]
+条件对抗学习通过判别器估计局部图像对来自真实配对数据的概率。记 $P(x,\hat y)$ 为各局部位置的真实类别概率，生成器对抗损失为
+\[
+ \mathcal L_{\rm adv}=-\mathbb E_{x}\!\left[\operatorname{mean}\log P(x,G(x))\right].
+\]
+判别器使用真实与合成图像对的二元交叉熵均值进行优化。更新生成器时固定判别器参数，使生成器在减小像素偏差的同时学习局部纹理分布。
+\subtopic{感知特征与结构相似性}
+感知损失采用固定参数的 ImageNet 预训练 VGG16 网络\refno{5}。灰度图复制为三个通道并按预训练统计量标准化。以第三个卷积块末端激活作为特征映射 $\phi$，记其元素数为 $N_\phi$。结构损失使用有效区域内的局部结构相似性指数（SSIM）\refno{6}。
+\[
+ \mathcal L_{\rm perc}=\frac{\|\phi(\hat y)-\phi(y)\|_1}{N_\phi},
+ \qquad \mathcal L_{\rm str}=1-\operatorname{SSIM}_{\Omega}(\hat y,y).
+\]
+\tblcap{4}{四种生成模型的训练目标}
+{\tabsetup\begin{tabularx}{\linewidth}{@{}p{.48\linewidth}Y@{}}
+\toprule 模型 & 生成器目标函数\\\midrule
+$L_1$ 重建 U-Net & $100\mathcal L_1$\\
+条件生成对抗网络 & $100\mathcal L_1+\mathcal L_{\rm adv}$\\
+感知约束条件生成对抗网络 & $100\mathcal L_1+\mathcal L_{\rm adv}+10\mathcal L_{\rm perc}$\\
+结构相似性约束 U-Net & $100\mathcal L_1+10\mathcal L_{\rm str}$\\
+\bottomrule\end{tabularx}\par}
+\desc{感知约束对比以条件生成对抗网络为参照。条件对抗与结构相似性约束分别以 $L_1$ 重建 U-Net 为参照。所有方法保持生成器结构和输入分辨率一致。}
+
+\topic{05}{训练设计与评价方法}{实验设计}
+\subtopic{统一训练轮数}
+T1 生成器先以 $L_1$ 重建损失训练 10 轮，获得共同初始权重。四种方法在此基础上各训练 100 轮，共用的 10 轮预训练单独计算。各方法采用一致的样本顺序和随机几何变换。两种对抗模型使用相同的判别器初始化方式。
+
+采用 Adam 优化器，批量大小为 4，动量参数为 $(0.5,0.999)$。预训练与正式训练的生成器学习率分别为 $2\times10^{-4}$ 和 $10^{-4}$。判别器学习率为 $2\times10^{-4}$，每批依次更新判别器与生成器。T2 模型从 T1 的 $L_1$ 重建 U-Net 正式训练第 20 轮权重初始化，学习率为 $5\times10^{-5}$，以重建损失微调全部参数 100 轮。
+\subtopic{模型选择}
+分别报告统一训练 100 轮后的结果和按验证集选定轮次的结果。每两轮对 3 名验证集受试者计算平均 SSIM。对每种方法，在距最高 SSIM 不超过 0.001 的候选轮次中，优先选取平均绝对误差（MAE）较低者，其次选取峰值信噪比（PSNR）较高者。T1 方法间按相同规则选定主要模型。
+\subtopic{指标与统计单位}
+以低场头部前景和高场有效视野的交集 $\Omega$ 为评价区域。对单名受试者，令 $e_i=\hat y_i-y_i$，数据动态范围设为 1，合并所有有效层的像素后计算
+\[
+ \operatorname{MAE}=\frac{\sum_{i\in\Omega}|e_i|}{|\Omega|}, \qquad
+ \operatorname{PSNR}=-10\log_{10}\!\left(\frac{\sum_{i\in\Omega} e_i^2}{|\Omega|}\right).
+\]
+SSIM 在 $11\times11$ 高斯加权窗口内比较均值、方差与协方差。对预测与参考的局部窗口 $u$ 和 $v$，计算
+\[
+ \operatorname{SSIM}(u,v)=
+ \frac{(2\mu_u\mu_v+0.01^2)(2\sigma_{uv}+0.03^2)}
+ {(\mu_u^2+\mu_v^2+0.01^2)(\sigma_u^2+\sigma_v^2+0.03^2)}.
+\]
+高斯窗口标准差为 1.5 像素，仅对完整落在有效区域的窗口取平均。MAE 越低、PSNR 与 SSIM 越高，表示与配准参考的一致性越高。
+
+测试结果按受试者等权汇总，报告均值和样本标准差。方法间差异采用受试者内配对差值描述。本研究沿用既往实验的 4 名测试受试者开展补充分析。模型和轮次的选择仅依据验证集，测试结果用于描述同一队列中的性能差异。
+
+\topic{06}{训练损失与验证集收敛特征}{结果}
+\subtopic{训练误差与结构相似性的变化}
+不同模型的损失函数包含不同的约束项，数值尺度各异。图 2 比较各方法共有的像素重建误差及验证集 SSIM，表 5 分析同一模型在训练后期的总损失与验证表现。
+<<curves>>
+\figcap{2}{横轴为训练轮次。左图为各轮全图训练 MAE，右图为每两轮测得的验证集平均 SSIM。T2 使用独立的对比度与初始化条件，曲线用于描述其自身训练过程。}
+\tblcap{5}{训练后期的平均总损失和平均验证 SSIM，以及验证集选定的模型}
+{\tabsetup\fontsize{10}{13.4}\selectfont\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule & \multicolumn{2}{c}{生成器总损失} & \multicolumn{2}{c}{验证集 SSIM} & \multicolumn{2}{c}{验证集选定模型}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+模型 & 61--80 轮 & 81--100 轮 & 61--80 轮 & 81--100 轮 & 轮次 & SSIM\\\midrule
+<<loss_rows>>
+\bottomrule\end{tabular*}\par}
+\desc{每个区间含 20 轮训练及 10 次验证。总损失按训练轮次平均。SSIM 先对 3 名验证集受试者等权平均，再对区间内 10 次验证取均值。}
+\subtopic{主要模型的收敛特征}
+<<convergence>>
+
+\topic{07}{T1 加权影像的定量评价}{结果}
+\subtopic{统一训练 100 轮的比较}
+插值基线直接取经过去噪、强度标准化及线性插值的低场输入。在相同的评价掩膜下，将四种方法的第 100 轮输出与配准后的高场参考逐一比较。
+\tblcap{6}{T1 第 100 轮模型的测试集结果}
+{\tabsetup\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule 方法 & PSNR（dB）$\uparrow$ & SSIM $\uparrow$ & MAE $\downarrow$\\\midrule
+<<t1fixed>>
+\bottomrule\end{tabular*}\par}
+\desc{所有测试集指标均以 4 名受试者的均值及样本标准差表示。粗体为该列按未舍入均值确定的最优数值。}
+<<t1fixed_text>>
+\subtopic{验证集选定轮次的比较}
+<<selection>>
+\tblcap{7}{验证集选定的各 T1 模型在同一测试队列中的结果}
+{\tabsetup\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule 方法 & 轮次 & PSNR（dB）$\uparrow$ & SSIM $\uparrow$ & MAE $\downarrow$\\\midrule
+<<t1best>>
+\bottomrule\end{tabular*}\par}
+<<t1best_text>>
+
+\newgeometry{top=13mm,bottom=13mm,left=12mm,right=12mm,noheadfoot}
+\begin{landscape}
+\thispagestyle{empty}
+\pdfbookmark[1]{T1 加权影像的跨场强合成与绝对误差}{sec08}
+\noindent{\sffamily\bfseries\color{teal}\fontsize{10}{14}\selectfont 08\quad\textbar\quad 结果\hfill 超低场脑磁共振图像合成\quad\textbar\quad \thepage\enspace/\enspace 12\par}
+\vspace{1mm}
+\noindent{\sffamily\bfseries\color{ink}\fontsize{19}{25}\selectfont T1 加权影像的跨场强合成与绝对误差\par}
+\vfill
+<<comparison>>
+\vfill
+\noindent{\fontsize{10.8}{16.2}\selectfont\color{muted}\lbl{图 3}\enspace
+测试集全部 4 名受试者的 T1 影像与误差分布。每行显示一名受试者的中间有效轴位层，采用神经学显示方向，图像左侧对应受试者左侧。左栏为低场输入、实测 3\,T 参考与四种模型的合成图像，右栏为有效区域掩膜及绝对误差图。各模型采用验证集选定的权重。图下方的 SSIM 和 MAE 按受试者全部有效层计算，绿色粗体标示每行最高 SSIM 和最低 MAE。热图采用统一色标。\par}
+\end{landscape}
+\restoregeometry
+
+\topic{09}{T1 受试者内配对差异与损失项效应}{结果}
+\subtopic{相对于插值基线的变化}
+<<grid_observations>>
+\tblcap{8}{验证集选定模型相对于插值基线的受试者内平均差值}
+{\tabsetup\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule 方法 & $\Delta$PSNR（dB） & $\Delta$SSIM & $\Delta$MAE & SSIM 提高人数\\\midrule
+<<paired>>
+\bottomrule\end{tabular*}\par}
+\desc{MAE 差值为负表示误差降低。改善人数按未舍入的受试者级指标统计。}
+<<paired_plot>>
+\figcap{4}{相对插值基线的 SSIM 差值。圆点与横线分别表示配对差值的均值及均值两侧一个样本标准差。}
+\subtopic{损失项的配对比较}
+<<error_observations>>
+\tblcap{9}{统一训练至第 100 轮后各损失项的受试者内平均效应}
+{\tabsetup\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule 新增约束 & $\Delta$PSNR（dB） & $\Delta$SSIM & $\Delta$MAE & SSIM 提高人数\\\midrule
+<<contrasts>>
+\bottomrule\end{tabular*}\par}
+\desc{条件对抗和结构相似性约束以 $L_1$ 重建 U-Net 为参照。感知约束以条件生成对抗网络为参照。表 9 比较固定训练轮次，表 8 和图 4 采用验证集选定的模型。}
+
+\topic{10}{T2 加权影像的迁移学习结果}{结果}
+T2 影像独立进行配准与强度标准化，受试者划分与 T1 保持一致。以固定的 T1 重建参数初始化后，对 T2 的第 100 轮和验证集选定轮次分别进行评价。
+\tblcap{10}{T2 测试集的受试者级重建结果}
+{\tabsetup\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule 方法 & 轮次 & PSNR（dB）$\uparrow$ & SSIM $\uparrow$ & MAE $\downarrow$\\\midrule
+<<t2test>>
+\bottomrule\end{tabular*}\par}
+\par\vspace{4mm}
+\noindent\begin{minipage}[t]{.54\linewidth}\vspace{0pt}
+<<t2_grid>>
+\end{minipage}\hfill\begin{minipage}[t]{.425\linewidth}\vspace{0pt}\fontsize{11.1}{18.4}\selectfont
+\subtopic{序列内比较}
+\noindent <<t2text>>
+\subtopic{迁移效应的解释}
+\noindent T1 与 T2 的组织对比度和面内采样间距不同，跨序列的绝对分数差异同时受到成像条件的影响。本研究未设置随机初始化的 T2 重建对照，现有结果无法分离预训练权重与 T2 监督学习各自的贡献。
+\end{minipage}\par
+\figcap{5}{4 名测试受试者的 T2 加权影像，按与 T1 相同的规则提取中间有效层。合成图像采用 T2 验证集选定的模型，参考图像取自对应的高场扫描。}
+
+\topic{11}{讨论与结论}{讨论}
+\subtopic{损失函数与重建质量}
+<<discussion>>
+
+结构相似性约束直接优化局部亮度、对比度与相关性，与 SSIM 评价指标的定义一致。该指标上的优势需要结合像素误差和高场参考共同解释。条件对抗学习约束局部纹理分布，自然图像预训练的感知特征则受训练域差异影响。两者对视觉纹理的作用均不足以单独证明解剖信息得到恢复。
+\subtopic{研究局限}
+低场层厚为 5\,mm，层内存在部分容积效应。高场参考重采样到对应层中心后仍可能残留几何误差。二维生成器缺少层间连续性约束，预测结果不能用于推断未采集层面的细小结构。头部前景还包含颅外组织，评价区域的选择可能改变各模型的相对表现。
+
+本研究仅纳入单一公开队列的健康成人，测试集样本量有限，且使用相同划分开展过多轮实验。结果主要用于描述本队列中的配对重建差异。病变保真度、不同场强间的泛化性能及临床诊断价值均需独立数据验证。
+\subtopic{结论}
+<<conclusion>>
+\subtopic{参考文献}
+\entry{1}{https://openneuro.org/datasets/ds006557}{OpenNeuro. Ultra-low-field brain MRI: test-retest reliability and correspondence to high-field MRI. Dataset ds006557.}
+\entry{2}{https://doi.org/10.1162/IMAG.a.930}{Váša F, Bennallick C, Bourke N J, et al. Ultra-low-field brain MRI morphometry: Test–retest reliability and correspondence to high-field MRI. Imaging Neuroscience, 2025.}
+\entry{3}{https://arxiv.org/abs/1505.04597}{Ronneberger O, Fischer P, Brox T. U-Net: Convolutional Networks for Biomedical Image Segmentation. MICCAI, 2015.}
+\entry{4}{https://arxiv.org/abs/1611.07004}{Isola P, Zhu J Y, Zhou T, et al. Image-to-Image Translation with Conditional Adversarial Networks. CVPR, 2017.}
+\entry{5}{https://arxiv.org/abs/1603.08155}{Johnson J, Alahi A, Fei-Fei L. Perceptual Losses for Real-Time Style Transfer and Super-Resolution. ECCV, 2016.}
+\entry{6}{https://doi.org/10.1109/TIP.2003.819861}{Wang Z, Bovik A C, Sheikh H R, et al. Image quality assessment: From error visibility to structural similarity. IEEE Transactions on Image Processing, 2004, 13(4), 600–612.}
+\end{document}

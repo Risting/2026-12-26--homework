@@ -1,0 +1,16 @@
+{
+  "framework": "pytorch",
+  "architecture": "UNet",
+  "channels": 1,
+  "image_size": 256,
+  "data_range": [
+    0,
+    1
+  ],
+  "input_field_t": 0.064,
+  "target_field_t": 3,
+  "checkpoint_format": "torch.save",
+  "state_dict_key": "model",
+  "recommended_t1": "weights/t1-structural-e092.pth",
+  "recommended_t2": "weights/t2-transfer-e090.pth"
+}

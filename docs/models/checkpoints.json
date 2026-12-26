@@ -1,0 +1,132 @@
+[
+  {
+    "file": "weights/t1-l1-e100.pth",
+    "source": "artifacts/epoch100/A/best.pth",
+    "sha256": "aeaea8cf494dce37fb8049ced8e700abbcf31f9e9bef478dc2258514ebd39053",
+    "method": "A",
+    "epoch": 100,
+    "selection": "best",
+    "test": {
+      "ssim": 0.5108484554192629,
+      "mae": 0.07470914265356841,
+      "psnr": 19.208661043962117
+    }
+  },
+  {
+    "file": "weights/t1-l1-e100.pth",
+    "source": "artifacts/epoch100/A/epoch100.pth",
+    "sha256": "aeaea8cf494dce37fb8049ced8e700abbcf31f9e9bef478dc2258514ebd39053",
+    "method": "A",
+    "epoch": 100,
+    "selection": "epoch100",
+    "test": {
+      "ssim": 0.5108484526061341,
+      "mae": 0.07470914265150062,
+      "psnr": 19.208661043798365
+    }
+  },
+  {
+    "file": "weights/t1-conditional-gan-e014.pth",
+    "source": "artifacts/epoch100/B/best.pth",
+    "sha256": "aa5d167010b6f3e92f566b7dc32895fe096f5c496ec74cd7dfe32a301acd2399",
+    "method": "B",
+    "epoch": 14,
+    "selection": "best",
+    "test": {
+      "ssim": 0.38099769312128356,
+      "mae": 0.09453840875999328,
+      "psnr": 17.600253738902904
+    }
+  },
+  {
+    "file": "weights/t1-conditional-gan-e100.pth",
+    "source": "artifacts/epoch100/B/epoch100.pth",
+    "sha256": "ca0dddb7131bca91b4b5135601f67e837f4f5178ec0cf98989135dcb961296e0",
+    "method": "B",
+    "epoch": 100,
+    "selection": "epoch100",
+    "test": {
+      "ssim": 0.34080172306915235,
+      "mae": 0.09987869518813569,
+      "psnr": 17.081936392408387
+    }
+  },
+  {
+    "file": "weights/t1-perceptual-gan-e014.pth",
+    "source": "artifacts/epoch100/C/best.pth",
+    "sha256": "181c668ce20797552b76e8027abee383c8c986a801170626223bc101889a0b03",
+    "method": "C",
+    "epoch": 14,
+    "selection": "best",
+    "test": {
+      "ssim": 0.3759801755893873,
+      "mae": 0.09613318238846098,
+      "psnr": 17.346873136149306
+    }
+  },
+  {
+    "file": "weights/t1-perceptual-gan-e100.pth",
+    "source": "artifacts/epoch100/C/epoch100.pth",
+    "sha256": "371cb93b2b636e3f6db4cad59650bae433511870f6b91f8e89a7babf9731215c",
+    "method": "C",
+    "epoch": 100,
+    "selection": "epoch100",
+    "test": {
+      "ssim": 0.331047770364413,
+      "mae": 0.10114628430997082,
+      "psnr": 16.9647135283416
+    }
+  },
+  {
+    "file": "weights/t1-structural-e092.pth",
+    "source": "artifacts/epoch100/D/best.pth",
+    "sha256": "86140bc0f8d9a64d9d51283e8234f119c25444bd58a8a9a955e6d27dc1097605",
+    "method": "D",
+    "epoch": 92,
+    "selection": "best",
+    "test": {
+      "ssim": 0.5260216643239384,
+      "mae": 0.0762897900667964,
+      "psnr": 19.06991386885508
+    }
+  },
+  {
+    "file": "weights/t1-structural-e100.pth",
+    "source": "artifacts/epoch100/D/epoch100.pth",
+    "sha256": "950c846d2bfdc7c5e2b64199a3116ec44a8da48d8fd7fd6b6ddfc19afdb4b0dc",
+    "method": "D",
+    "epoch": 100,
+    "selection": "epoch100",
+    "test": {
+      "ssim": 0.5249888726267152,
+      "mae": 0.07658087873150451,
+      "psnr": 19.041715704997593
+    }
+  },
+  {
+    "file": "weights/t2-transfer-e090.pth",
+    "source": "artifacts/epoch100/T2/best.pth",
+    "sha256": "8ca1c1cea85e2e4037004d435e6c21b285090a0b25511d1ce2135aac2305f9ed",
+    "method": "T2",
+    "epoch": 90,
+    "selection": "best",
+    "test": {
+      "ssim": 0.3889912717920445,
+      "mae": 0.10318548361946553,
+      "psnr": 16.09894352895155
+    }
+  },
+  {
+    "file": "weights/t2-transfer-e100.pth",
+    "source": "artifacts/epoch100/T2/epoch100.pth",
+    "sha256": "b0a77d2dd432624814f99d49bbeab9e1aac1cdf7d77a375b0dd7d0cdeaa770d8",
+    "method": "T2",
+    "epoch": 100,
+    "selection": "epoch100",
+    "test": {
+      "ssim": 0.38896862263345017,
+      "mae": 0.10300725229702025,
+      "psnr": 16.090597531825672
+    }
+  }
+]
