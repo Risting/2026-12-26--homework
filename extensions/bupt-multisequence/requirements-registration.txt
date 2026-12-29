@@ -1,0 +1,6 @@
+# Separate environment for the team's image preparation.
+numpy==2.2.6
+scipy==1.15.3
+scikit-image==0.25.2
+nibabel==5.4.2
+Pillow==12.3.0

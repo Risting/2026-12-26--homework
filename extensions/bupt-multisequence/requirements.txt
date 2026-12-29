@@ -1,0 +1,14 @@
+# Training and verification. Install torch with a CUDA wheel compatible with the host.
+torch==2.6.0
+numpy==1.26.4
+scipy==1.11.4
+scikit-image==0.24.0
+nibabel==5.3.2
+Pillow==10.1.0
+matplotlib==3.9.4
+fonttools
+openpyxl==3.1.5
+XlsxWriter==3.3.7
+python-pptx==1.0.2
+python-docx==1.1.0
+PyMuPDF==1.25.3
