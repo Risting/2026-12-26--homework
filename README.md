@@ -1,5 +1,7 @@
 # 跨场强脑磁共振图像合成
 
+**小组实验报告 · 81 页**　[在线阅读](docs/group-report.pdf) · [下载 PDF（7.1 MB）](docs/group-report.pdf?raw=true)
+
 **小组完整汇报 · 16 页公开版**　[下载 PPTX（含逐页讲稿）](extensions/bupt-multisequence/slides/group-16.pptx?raw=true) · [下载 PDF](extensions/bupt-multisequence/slides/group-16.pdf?raw=true) · [在线预览](extensions/bupt-multisequence/slides/group-16.pdf)
 
 第 1–11 页沿用小组原稿，第 12–15 页用汇总统计图展示北邮实验，第 16 页共同总结 KCL 与北邮。
