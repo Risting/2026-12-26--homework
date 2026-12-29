@@ -1,5 +1,9 @@
 # 跨场强脑磁共振图像合成
 
+**小组完整汇报 · 16 页公开版**　[下载 PPTX（含逐页讲稿）](extensions/bupt-multisequence/slides/group-16.pptx?raw=true) · [下载 PDF](extensions/bupt-multisequence/slides/group-16.pdf?raw=true) · [在线预览](extensions/bupt-multisequence/slides/group-16.pdf)
+
+第 1–11 页沿用小组原稿，第 12–15 页用汇总统计图展示北邮实验，第 16 页共同总结 KCL 与北邮。
+
 从低场脑 MRI 合成 3 T 影像，哪些输入能帮助恢复个体结构？三组课程实验依次比较单层重建、真实邻层与跨设备迁移，以及北邮多序列输入与双路融合。KCL 沿用同一份[受试者划分](splits/kcl_v1.json)（16 人训练、3 人验证、4 人测试）。北邮采用 10 人逐人留一，每折 9 人训练、1 人留出。
 
 | 研究问题 | 阅读与汇报 | 复现与复核 |
@@ -30,7 +34,7 @@ python3 extensions/subject-fidelity/verify.py
 python3 extensions/bupt-multisequence/verify.py
 ```
 
-安装 `python-pptx` 后，运行以下命令可生成 [16 页小组汇报](extensions/bupt-multisequence/REPRODUCE.md#生成小组汇报)。保留原稿前 11 页和讲稿，接入北邮 4 页实验，并用 KCL 与北邮的共同结论收尾。新增页只展示汇总数值。
+如需从原稿和结果表[重新生成汇报](extensions/bupt-multisequence/REPRODUCE.md#生成小组汇报)，安装 `python-pptx` 后运行以下命令。
 
 ```bash
 python3 extensions/bupt-multisequence/code/briefing.py

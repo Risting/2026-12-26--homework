@@ -21,7 +21,9 @@ python3 extensions/subject-fidelity/verify.py
 
 ## 生成小组汇报
 
-在完整仓库根目录运行下列命令。只依赖 `python-pptx` 和仓库中的原稿与结果表，无需下载影像、权重或安装训练环境。
+可直接下载 [16 页 PPTX（含逐页讲稿）](slides/group-16.pptx?raw=true) 和 [16 页 PDF](slides/group-16.pdf?raw=true)，也可[在线预览](slides/group-16.pdf)。
+
+如需重新生成，在完整仓库根目录运行下列命令。只依赖 `python-pptx` 和仓库中的原稿与结果表，无需下载影像、权重或安装训练环境。
 
 ```bash
 python3 -m pip install python-pptx==1.0.2
@@ -32,6 +34,14 @@ python3 extensions/bupt-multisequence/code/briefing.py
 
 - `group-16.pptx` 保留[小组原稿](../subject-fidelity/slides/briefing.pptx)前 11 页和备注。第 12–15 页依次展示北邮输入设计、配对差、结构复核和双路融合。第 16 页并列总结 KCL 与北邮。
 - `briefing.pptx` 只含后五页。可直接下载[可编辑版](slides/briefing.pptx)或阅读[PDF](slides/briefing.pdf)。新增页采用汇总数据，图形和文字均可编辑。
+
+仓库中的 16 页下载版压缩了原稿内的插图，便于传输。上述命令生成的 PPTX 保留原稿插图的分辨率。两版的文字、可编辑图表和讲稿一致。
+
+要导出 PDF，可在 PowerPoint 中打开合并稿并另存为 PDF。使用已安装 LibreOffice 与 Noto Sans CJK 字体的 Linux 环境时，也可在仓库根目录执行以下命令。PDF 与 PPTX 保存在同一输出目录。
+
+```bash
+(cd extensions/bupt-multisequence/work && bash ../code/office.sh briefing briefing/group-16.pptx)
+```
 
 课堂版在本地保留逐人对照和误差图。下方 `graphics` 步骤需要完整复现输出，课堂版与公开版共用同一份结论和讲稿。
 

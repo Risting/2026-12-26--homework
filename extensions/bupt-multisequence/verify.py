@@ -13,7 +13,7 @@ def read(name):
 
 
 def verify_slides(summary, contrasts):
-    """Check the published supplement without an Office or python-pptx install."""
+    """Check both decks without an Office or python-pptx install."""
     with zipfile.ZipFile(HERE / "slides/briefing.pptx") as z:
         names = z.namelist()
         assert len(names) == len(set(names)) and z.testzip() is None
@@ -33,7 +33,16 @@ def verify_slides(summary, contrasts):
         (fusion,) = [s for s in text if "小组单层 M 的平均 SSIM" in s]
         assert f"{scores['M']:.4f}" in fusion
         assert f"{scores['H2']-scores['M']:.4f}" in fusion
-    print("Verified five editable summary slides with notes and no embedded media.")
+        supplement = {name: z.read(name) for name in pages + notes}
+    with zipfile.ZipFile(HERE / "slides/group-16.pptx") as full:
+        names = full.namelist()
+        assert len(names) == len(set(names)) and full.testzip() is None
+        assert not any(b'TargetMode="External"' in full.read(k) for k in names if k.endswith(".rels"))
+        for prefix in ("ppt/slides/slide", "ppt/notesSlides/notesSlide"):
+            assert sum(k.startswith(prefix) and k.endswith(".xml") for k in names) == 16
+        # Both exports come from the same presentation, retaining the same part names.
+        assert all(full.read(name) == data for name, data in supplement.items())
+    print("Verified all 16 slides and notes, including the five published aggregate slides.")
 
 
 def verify():

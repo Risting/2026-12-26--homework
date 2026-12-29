@@ -1,10 +1,12 @@
 # 0.2 T 脑 MRI 的邻层与多序列融合
 
+**小组完整汇报 · 16 页公开版**　[下载 PPTX（含逐页讲稿）](slides/group-16.pptx?raw=true) · [下载 PDF](slides/group-16.pdf?raw=true) · [在线预览](slides/group-16.pdf)
+
 本扩展接续[小组原报告](../subject-fidelity/REPORT.md)中的北邮留一实验。预先指定的问题是，看过 T1 真实三层后，加入低场 T2 和 FLAIR 能否改善 3 T T1 的结构相似度。数据为 10 人同人配对，低场每人 15 个实测位置。结果反映既有开发样本上的配对变化，不能代表一批独立新受试者。
 
-**[汇报后五页 PPT](slides/briefing.pptx) · [在线阅读 PDF](slides/briefing.pdf) · [生成完整 16 页汇报](REPRODUCE.md#生成小组汇报) · [汇报总表](tables/report_summary.csv)**
+**[只取后五页 PPT](slides/briefing.pptx) · [后五页 PDF](slides/briefing.pdf) · [重新生成汇报](REPRODUCE.md#生成小组汇报) · [汇报总表](tables/report_summary.csv)**
 
-前四页依次说明输入设计、逐人配对差的分布、边缘和层间误差、双路融合。最后一页共同总结 KCL 与北邮，附演讲者备注。合并时保留[组员原稿](../subject-fidelity/slides/briefing.pptx)前 11 页，用这五页替换原结论页。
+合并版保留[组员原稿](../subject-fidelity/slides/briefing.pptx)前 11 页。第 12–15 页依次说明输入设计、配对差、边缘和层间误差、双路融合。第 16 页共同总结 KCL 与北邮。北邮新增内容均使用汇总统计图。
 
 ## 主要结果
 
@@ -46,4 +48,4 @@
 
 北邮样本出自 [PairedMRIData](https://github.com/AI4DMR/PairedMRIData/tree/5d17c8112d08837dd93f9c81df8ad1826e5024e6)，来源和采集时间见[数据论文](https://doi.org/10.12290/xhyxzz.2026-0431)。KCL 同日 64 mT 和 3 T 配对见 [OpenNeuro](https://doi.org/10.18112/openneuro.ds006557.v1.0.2)。两批数据均为公开研究影像，不代表班级秋季自采数据。北邮每人仅 15 层。留一折的训练集相互重叠，重采样区间只作描述。未进行医生盲评或临床验证。
 
-独立打包的本地材料保留训练日志、逐人叠图、折外输出及敏感的原始文件路径。合并目录不含任何原始体积、权重或逐人图像。
+完整汇报沿用组员原稿中已公开的示意图和影像。北邮实验的逐人图像、模型权重、折外预测和训练日志仅保留在本地。

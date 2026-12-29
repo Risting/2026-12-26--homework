@@ -447,7 +447,7 @@ def save(p, path, count):
 
 
 def build(output):
-    """Keep the existing team file untouched and publish only the five aggregate slides."""
+    """Build the full group deck and its five-slide supplement without changing the original."""
     p = Presentation(ORIG)
     if len(p.slides) != 12 or "0.2 T" not in p.slides[10].shapes.title.text:
         raise ValueError("Expected the original twelve-slide subject-fidelity deck")
