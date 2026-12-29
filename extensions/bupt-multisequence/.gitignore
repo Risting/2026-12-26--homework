@@ -1,0 +1,17 @@
+work/
+*.pyc
+__pycache__/
+*.npy
+*.npz
+*.pth
+*.nii.gz
+*.png
+*.jpg
+*.xlsx
+*.docx
+*.html
+!code/viewer_template.html
+!slides/briefing.pptx
+!slides/briefing.pdf
+!slides/group-16.pptx
+!slides/group-16.pdf

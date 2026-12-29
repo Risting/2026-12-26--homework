@@ -1,0 +1,161 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>北邮 0.2 T → 3 T · 逐层对照</title>
+<style>
+:root{color-scheme:light;--deep:#102e40;--green:#007367;--blue:#276299;--line:#dbe6ed;--text:#4a6579}
+*{box-sizing:border-box}body{margin:0;color:var(--deep);background:#f2f6f8;font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; font-size:14px;font-variant-numeric:tabular-nums}
+main{max-width:1300px;padding:20px 28px 30px;margin:auto}
+header,.row,.left,.tabs,.compare{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.eyebrow{color:var(--green);font-weight:700;font-size:13px;letter-spacing:.04em}
+h1{font-size:26px;line-height:1.4;margin:5px 0}h1 span{font-size:15px;color:var(--text);font-weight:500;margin-left:18px}
+select,button{font:inherit;color:inherit;font-weight:500;padding:7px 10px;border-radius:6px;border:1px solid #c6d5df;background:white;cursor:pointer;height:38px;max-width:100%}
+button:hover,select:hover{border-color:var(--green);background:#f2faf9}button:disabled{cursor:default;opacity:.45}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--green); outline-offset:2px}
+#export{background:var(--green);border-color:var(--green);color:white;font-weight:700;padding:6px 18px}
+strong,.kv{font-weight:700}#leftId,#rightId{min-width:180px}.blue{color:var(--blue)}.green{color:var(--green)}
+.controls{background:white;border:1px solid var(--line);border-radius:10px;padding:13px 18px;margin:12px 0}
+.row+.row{margin-top:12px;padding-top:12px;border-top:1px solid #edf2f4}
+#z{flex:1;min-width:90px;accent-color:var(--green);cursor:pointer}
+#layer{width:88px;text-align:center;color:var(--green);font-weight:700}
+.tabs{gap:5px} .tabs button{height:34px;border:0;background:#f0f5f8;padding:4px 13px;color:var(--text)}
+.tabs button.active{background:#dff3ef;color:var(--green);font-weight:700}
+#comp{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.result{display:flex;align-items:center;justify-content:space-between;gap:7px;font-size:14px;flex-wrap:wrap;min-width:0}
+.result b{font-weight:700;font-size:17px}
+#compare{font-weight:700;font-size:14px}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:10px 0 12px}
+figure{padding:0;margin:0;background:#0b1721;border-radius:7px;overflow:hidden}
+figcaption{display:flex;align-items:center;gap:4px;justify-content:space-between;color:#edf6fa;font-weight:600;padding:8px 12px;font-size:14px;line-height:1.4;min-height:36px}
+figcaption small{font-weight:400;color:#bed1de}
+canvas{display:block;width:100%;height:auto;aspect-ratio:1/1;image-rendering:pixelated;cursor:crosshair;background:#000}
+figcaption.lft{background:#204e78}figcaption.rgt{background:#00665d}
+.tip{font-size:13px;color:var(--text);line-height:1.9}
+.mini{font-size:12px;color:var(--text)}.legend{height:12px;width:152px;display:inline-block;border-radius:3px;vertical-align:middle;background:linear-gradient(90deg,#000004,#51127c,#b73779,#fc8961,#fcfdbf)}
+#state{padding-left:7px}details{margin-top:14px;border-top:1px solid var(--line);padding-top:10px;color:var(--text);font-size:13px;line-height:1.9}
+summary{cursor:pointer;color:var(--deep);font-weight:600}.hidden{display:none}
+@media(max-width:900px){main{padding:16px}#grid,#comp{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.result{font-size:12px}.result b{font-size:14px}.controls{padding:12px}h1 span{display:block;margin:0}.tabs button{font-size:12px;padding:5px 7px}figcaption{font-size:13px;padding:6px 8px}figcaption small{display:none}.row,.left{gap:8px}}
+@media(max-width:580px){#comp{grid-template-columns:1fr}#z{order:4;flex-basis:100%}body{font-size:13px}h1{font-size:22px}main{padding:12px}#leftId,#rightId{min-width:0;width:100%}.sel{display:block;flex:1 1 135px;min-width:0}.sel select{font-size:12px;padding:6px}button{padding:6px 8px}.left{flex-wrap:wrap}.wide{width:100%}#swap{display:none}#layer{width:auto}#s{width:66px}figcaption{min-height:34px}.tabs{flex-wrap:wrap}.tip{font-size:12px}#compare{font-size:12px}}
+@media print{body{background:white}button,select,.controls,details,.tip{display:none!important}main{padding:0}#grid{grid-template-columns:repeat(4,1fr);print-color-adjust:exact}figure{break-inside:avoid}}
+</style></head>
+<body><main>
+<header><div><div class="eyebrow">智能医学影像技术实验　 /　 北邮公开数据</div>
+<h1>0.2 T → 3 T　逐层对照<span>10 人 · 150 层 · 按人留一</span></h1></div>
+<div class="left"><button id="reset">还原视野</button><button id="export" disabled>导出本页 PNG</button></div></header>
+<section class="controls">
+<div class="row"><div class="left wide"><label>受试者 <select id="s" aria-label="受试者"></select></label>
+<label class="sel blue">左侧 <select id="leftId" aria-label="左侧方法"></select></label><button id="swap" title="交换两侧方法">⇄</button>
+<label class="sel green">右侧 <select id="rightId" aria-label="右侧方法"></select></label></div>
+<div class="tabs"><button id="lo" title="主比较最低差值">差值最小</button><button id="mid" title="最接近组中位数">近中位数</button><button id="hi" title="主比较最大差值">差值最大</button></div></div>
+<div class="row"><button id="prev">← 上一层</button><input type="range" min="1" max="15" value="8" id="z" aria-label="轴位层号"><span id="layer"></span><button id="next">下一层 →</button>
+<div class="tabs"><button id="sub" class="active">整人指标</button><button id="sl">当前层指标</button></div></div>
+<div class="row" id="comp"><div class="result blue" id="ml"></div><div class="result green" id="mr"></div></div></section>
+<div class="row"><div id="compare" aria-live="polite"></div><div class="mini">绝对误差　0　<span class="legend"></span>　≥ 0.4 <span id="state">载入中</span></div></div>
+<section id="grid"></section>
+<div class="tip">点任一图像可同步放大该位置，再点可还原。方向键切换层面。图像统一显示 [0, 1]，误差图仅显示有效区，颜色越亮误差越大。视野变化不影响指标。</div>
+<details><summary>方法、评分区域与数据说明</summary>
+<p>本页只展示有实际预测图的模型。单层和直接推断为本轮复核图，汇报中的小组单层均值 0.5570 来自原始迁移表。A、B 只使用 T1，C、D 同时使用 T1、T2 和 FLAIR。A、C 在每个序列重复中心层，B、D 取相邻三层。E 用 T1＋T2，F 用 T1＋FLAIR。R9 是三序列残差网络。翻转均值是原图与水平翻转后预测再翻回的平均。mix4 和 mix8 用 B、D、E、F 四路，H2 和 H4 用 D 和 R9 两路，后一个各加镜像。折外权重只用于在这一折被留出的人。</p>
+<p>快捷键对应按 D 减 B 的整人 SSIM 差选出的最小、最接近中位数、最大三例。整人指标在 15 层内汇总，当前层指标仅供定位。对比图上的指标来自原始浮点数组。为便于浏览，灰度和有效区内的绝对误差各自独立量化至 8 位。黑色背景不计入评分。强度按各自前景归一化，3 T 参考已配准至实测低场层面。</p>
+<p>北邮 PairedMRIData 公开配对，编号仅在本轮实验内使用。组内原仓库的 B 编号与此处 P 编号没有直接对应关系。本页仅用于课程实验和算法评估。图中合成结果不能用作医学判断。全页离线工作。</p></details>
+</main>
+<script id="metadata" type="application/json">__METADATA__</script>
+<!--ATLAS-->
+<script>
+'use strict';
+const meta=JSON.parse(document.getElementById('metadata').textContent), by=id=>document.getElementById(id);
+const opts=(id,choices)=>choices.forEach(([key,name])=>by(id).add(new Option(name,key)));
+const match={lo:meta.examples.min,mid:meta.examples.median,hi:meta.examples.max};
+opts('s',meta.ids.map(x=>[x,x]));
+for(let id of ['leftId','rightId'])opts(id,meta.methods.map(k=>[k,meta.names[k]]));
+by('s').value=match.mid;by('leftId').value='B';by('rightId').value='D';
+let crop=null,whole=true,token=0,cache=new Map(),curr=[],titles=[];
+for(let i=0;i<8;i++){
+ const q=document.createElement('figure'), cap=document.createElement('figcaption'),can=document.createElement('canvas');
+ cap.id='c'+i;cap.className=[1,5].includes(i)?'lft':([2,6].includes(i)?'rgt':'');
+ can.id='v'+i;can.width=can.height=256;can.setAttribute('role','img');
+ can.addEventListener('click',e=>{const b=can.getBoundingClientRect(),fit=(u,l,w)=>Math.max(0,Math.min(160,Math.round(256*(u-l)/w)-48));crop=crop?null:[fit(e.clientX,b.left,b.width),fit(e.clientY,b.top,b.height)];draw()});
+ q.append(cap,can);by('grid').append(q);
+}
+async function load(id){
+ if(!cache.has(id)){
+   const img=new Image();
+   img.src='data:image/png;base64,'+by('atlas_'+id).textContent.trim();
+   cache.set(id,img.decode().then(()=>img));
+ }
+ return cache.get(id)
+}
+const pad=v=>v.toFixed(4),sign=(v,n=4)=>(v>0?'+':'')+v.toFixed(n).replace('-','−');
+const key=k=>({input:'T1',zero:'直接推断复核',M:'单层复核'})[k]||k;
+function info(k,values){
+ return '<b>'+key(k)+'</b><span>SSIM　<strong>'+pad(values[0])+'</strong></span><span>PSNR　<strong>'+values[1].toFixed(2)+'</strong> dB</span><span>MAE　<strong>'+pad(values[2])+'</strong></span>'
+}
+function state(){return [by('s').value,+by('z').value,by('leftId').value,by('rightId').value]}
+function draw(){
+ if(!curr.length)return;
+ const [s,z,a,b]=state(),i=z-1;
+ curr.forEach((img,j)=>{
+   const cv=by('v'+j),g=cv.getContext('2d',{willReadFrequently:true});
+   g.imageSmoothingEnabled=false;
+   const [dx,dy]=crop||[0,0],w=crop?96:256;
+   g.drawImage(img,(i%5)*256+dx,Math.floor(i/5)*256+dy,w,w,0,0,256,256);
+   if(j===5||j===6){
+     const data=g.getImageData(0,0,256,256),p=data.data;
+     for(let n=0;n<p.length;n+=4){const rgb=meta.lut[p[n]];p[n]=rgb[0];p[n+1]=rgb[1];p[n+2]=rgb[2]}
+     g.putImageData(data,0,0);
+   }
+   by('c'+j).innerHTML=titles[j][0]+'<small>'+titles[j][1]+'</small>';cv.setAttribute('aria-label',titles[j].join(' '));
+ });
+ by('state').textContent=crop?'局部放大':'完整视野';by('reset').disabled=!crop;
+}
+function stats(){
+ const [s,z,a,b]=state(),vals=k=>meta.people[s][k][whole?0:z],p=vals(a),q=vals(b);
+ by('ml').innerHTML=info(a,p);by('mr').innerHTML=info(b,q);
+ by('compare').textContent=(whole?'整人':'当前层')+'　'+key(b)+' − '+key(a)+'　　SSIM '+sign(q[0]-p[0])+'　　PSNR '+sign(q[1]-p[1],2)+' dB　　MAE '+sign(q[2]-p[2]);
+ by('sub').classList.toggle('active',whole);by('sl').classList.toggle('active',!whole);
+}
+async function update(){
+ document.body.dataset.ready='loading';by('export').disabled=true;const t=++token;
+ const [s,z,a,b]=state();
+ by('layer').textContent='第 '+z+' / 15 层';by('prev').disabled=z===1;by('next').disabled=z===15;stats();
+ Object.keys(match).forEach(k=>by(k).classList.toggle('active',s===match[k]&&a==='B'&&b==='D'));
+ const keys=['input',a,b,'ref','t2','err_'+a,'err_'+b,'flair'].map(k=>s+'_'+k);
+ for(const k of cache.keys())if(!keys.includes(k))cache.delete(k);
+ try {
+   const imgs=await Promise.all(keys.map(load));if(t!==token)return;
+   curr=imgs;titles=[['低场 T1','0.2 T · MSSE'],[meta.names[a],'左侧'],[meta.names[b],'右侧'],['3 T 参考','MPRAGE'],['低场 T2','0.2 T · FSE'],[key(a)+' 绝对误差','左侧'],[key(b)+' 绝对误差','右侧'],['低场 FLAIR','0.2 T']];
+   draw();document.body.dataset.frame=state().join('/');document.body.dataset.ready='ok';by('export').disabled=false
+ }catch(e){by('state').textContent='图层载入失败，请打开完整文件';document.body.dataset.ready='failed';console.error(e)}
+}
+for(let i of ['s','leftId','rightId'])by(i).onchange=()=>{if(i==='s')crop=null;update()};
+by('z').oninput=update;by('sub').onclick=()=>{whole=true;stats()};by('sl').onclick=()=>{whole=false;stats()};
+function move(d){by('z').value=Math.max(1,Math.min(15,+by('z').value+d));update()}
+by('prev').onclick=()=>move(-1);by('next').onclick=()=>move(1);
+by('reset').onclick=()=>{crop=null;draw()};
+by('swap').onclick=()=>{const x=by('leftId').value;by('leftId').value=by('rightId').value;by('rightId').value=x;update()};
+for(const k of Object.keys(match))by(k).onclick=()=>{by('s').value=match[k];by('leftId').value='B';by('rightId').value='D';by('z').value=8;whole=true;crop=null;update()};
+document.addEventListener('keydown',ev=>{
+ if(ev.target.tagName==='SELECT'||ev.target.tagName==='INPUT')return;
+ if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'){ev.preventDefault();move(ev.key==='ArrowLeft'?-1:1)}
+ if(ev.key==='Escape'){crop=null;draw()}
+});
+function makeSheet(){
+ const [s,z,a,b]=state(),o=document.createElement('canvas');o.width=2560;o.height=1440;const g=o.getContext('2d');g.imageSmoothingEnabled=false;
+ function txt(t,x,y,fs,clr='#102e40',bold=false,align='left'){
+   g.fillStyle=clr;g.font=(bold?'bold ':'')+fs+'px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif';g.textAlign=align;g.fillText(t,x,y)
+ }
+ g.fillStyle='#fff';g.fillRect(0,0,o.width,o.height);txt('北邮 0.2 T → 3 T　 /　 '+s+'　 ·　 第 '+z+' 层'+(crop?'　 ·　 局部放大':''),102,78,46,'#102e40',true);
+ txt('公开配对数据　 /　 课程实验',2456,72,30,'#007367',true,'right');
+ txt(by('compare').textContent,102,140,33,'#35546a');
+ for(let j=0;j<8;j++){
+   const x=130+(j%4)*594,y=221+(j>3?555:0);let col=[1,5].includes(j)?'#276299':([2,6].includes(j)?'#007367':'#102e40');
+   txt(titles[j][0],x+252,y-16,32,col,true,'center');g.drawImage(by('v'+j),x+7,y,490,490);
+ }
+ for(let j=0;j<2;j++){
+   const k=j===0?a:b,p=meta.people[s][k][whole?0:z];
+   txt(key(k)+'　SSIM '+pad(p[0])+'　 PSNR '+p[1].toFixed(2)+' dB　 MAE '+pad(p[2]),108+1190*j,1328,31,j===0?'#276299':'#007367',true)
+ }
+ txt('图像范围 0–1　 /　 有效区绝对误差，越亮越大　 /　 '+(whole?'整人指标':'当前层指标')+'　 /　 视野不改变评分范围',108,1400,27,'#546e81');
+ txt('0',1930,1400,25);meta.lut.forEach((t,i)=>{g.fillStyle='rgb('+t.join(',')+')';g.fillRect(1972+i*1.48,1375,2,24)});txt('≥ 0.4',2373,1400,25);return o;
+}
+by('export').onclick=()=>{const el=document.createElement('a');el.download=state().join('_')+(crop?'_局部':'')+'_'+(whole?'整人':'本层')+'.png';el.href=makeSheet().toDataURL('image/png');el.click()};
+update();
+</script></body></html>

@@ -1,0 +1,60 @@
+{
+  "base": "16b9a8f0bf9cc9eecd8755f2c9f98bd5529d0911",
+  "python": {
+    "python": "3.10.13",
+    "numpy": "1.26.4",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "cudnn": 90100,
+    "gpu": "NVIDIA GeForce RTX 3090"
+  },
+  "protocol": "652064b4ad06592303bf4f030965dd04bccd601c4214c526d5e870c63b6ab240",
+  "supplementary": "08ec9ff2fbdf6d523422a82db4c72b92299a777ba0579b03aebc72ed9f4be40d",
+  "pretraining_M": "5b97cd389dd431d60e2ffccd6d31cc4583c3da60ba1981ef2b6ba83c0a4fe804",
+  "pretraining_R3": "82f29eabfcd5b9e844e7be269fc7174583f7fed3fa0a9d25064a19bcefc7353d",
+  "main_lock": "6245bf26875730fb4b4af705d5f5e7128e63a28bf7f97fae6bbc782b661796d9",
+  "independent_lock": "f4aad4c2a9a5e91033c6a31c0cfd9edeec316a3f6a9b0b7e03fee2a57cbb1f81",
+  "freeze": "64880f4ffbe44e4d36077db9f71192fd1e21683c98de40214bf63ec4dc5d4eee",
+  "freeze_utc": "2026-12-27T09:41:02.500725+00:00",
+  "scored_utc": "2026-12-27T09:42:08.233738+00:00",
+  "metric_max_abs_error": {
+    "ssim": 0.0,
+    "mae": 8.326672684688674e-17,
+    "psnr": 3.552713678800501e-15,
+    "edge_mae": 1.3877787807814457e-17,
+    "interior_mae": 2.7755575615628914e-17,
+    "grad_mae": 2.0816681711721685e-17,
+    "adj_diff_mae": 2.7755575615628914e-17,
+    "adj_ratio": 3.3306690738754696e-16
+  },
+  "bootstrap_seed": 20261227,
+  "pretraining": {
+    "W": {
+      "epoch": 10,
+      "ran": 10,
+      "scores": {
+        "ssim": 0.38064431728406295,
+        "mae": 0.09504269640393755,
+        "psnr": 17.547507065295477
+      }
+    },
+    "M": {
+      "epoch": 82,
+      "ran": 100,
+      "scores": {
+        "ssim": 0.4573517279439643,
+        "mae": 0.0906677051485018,
+        "psnr": 17.457448239641362
+      }
+    },
+    "R3": {
+      "epoch": 52,
+      "ran": 72,
+      "scores": {
+        "ssim": 0.47828285387892233,
+        "mae": 0.08863019284568552,
+        "psnr": 17.700158989897417
+      }
+    }
+  }
+}

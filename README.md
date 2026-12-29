@@ -1,25 +1,46 @@
 # 跨场强脑磁共振图像合成
 
-本仓库收录两组相互衔接的课程实验。两组沿用同一份 [KCL 受试者划分](splits/kcl_v1.json)，请分别阅读各自的训练与选型规则。
+**小组完整汇报 · 16 页公开版**　[下载 PPTX（含逐页讲稿）](extensions/bupt-multisequence/slides/group-16.pptx?raw=true) · [下载 PDF](extensions/bupt-multisequence/slides/group-16.pdf?raw=true) · [在线预览](extensions/bupt-multisequence/slides/group-16.pdf)
+
+第 1–11 页沿用小组原稿，第 12–15 页用汇总统计图展示北邮实验，第 16 页共同总结 KCL 与北邮。
+
+从低场脑 MRI 合成 3 T 影像，哪些输入能帮助恢复个体结构？三组课程实验依次比较单层重建、真实邻层与跨设备迁移，以及北邮多序列输入与双路融合。KCL 沿用同一份[受试者划分](splits/kcl_v1.json)（16 人训练、3 人验证、4 人测试）。北邮采用 10 人逐人留一，每折 9 人训练、1 人留出。
 
 | 研究问题 | 阅读与汇报 | 复现与复核 |
 |---|---|---|
 | 原版实验 · 单层 U-Net 的四种损失对 T1、T2 有何影响？ | [原版报告](artifacts/epoch100/submission/KCL-MRI-report-100epochs.pdf) · [原版 PPT](artifacts/epoch100/submission/KCL-MRI-slides-100epochs.pptx) | [100 轮复现指南](RUN100.md) · [原版实验说明](docs/实验说明.md) |
 | T1 扩展 · 真实邻层、生成路径和跨设备预训练能保留多少个体信息？ | [扩展报告](extensions/subject-fidelity/REPORT.md) · [12 页 PPT](extensions/subject-fidelity/slides/briefing.pptx) · [在线阅读 PDF](extensions/subject-fidelity/slides/briefing.pdf) | [实验目录](extensions/subject-fidelity/) · [原始数值与字段](extensions/subject-fidelity/raw/) · [输入清单](extensions/subject-fidelity/data/) · [完整复跑](extensions/subject-fidelity/REPRODUCE.md) |
+| 北邮 0.2 T → 3 T · 已有三层 T1，再加 T2、FLAIR 或融合两个模型有多少收益？ | [实验结果](extensions/bupt-multisequence/README.md) · [汇报后五页 PPT](extensions/bupt-multisequence/slides/briefing.pptx) · [在线阅读 PDF](extensions/bupt-multisequence/slides/briefing.pdf) | [汇报总表](extensions/bupt-multisequence/tables/report_summary.csv) · [配对差值](extensions/bupt-multisequence/tables/contrasts.csv) · [复算与复现](extensions/bupt-multisequence/REPRODUCE.md) |
 
-## 先复核扩展结果
+## 主要发现
 
-在仓库根目录执行以下命令。只需 Python 3.9 或更新版本的标准库，无需下载医学影像或安装训练环境。
+| 数据与条件 | 平均 SSIM 的变化 | 如何解读 |
+|---|---|---|
+| [KCL 64 mT](extensions/subject-fidelity/tables/test.csv) · 重复中心层 → 真实邻层 | 0.5221 → **0.5574** | 4 人均提高。再融合到 0.5622 时，仅 2 人继续提高。 |
+| [北邮 0.2 T](extensions/subject-fidelity/tables/transfer.csv) · 从头训练 → 预训练后单层微调 | 0.5163 → **0.5570** | 小组原实验有 9 人提高。沿用原表的 `adapt` 作为单层基线 M。 |
+| [北邮多序列](extensions/bupt-multisequence/tables/contrasts.csv) · 三层 T1（B）→ 三序列各三层（D） | 0.5550 → **0.5583** | 6 人提高、4 人降低。均差 +0.0033，95% 配对重采样描述区间跨零。 |
+| [北邮双路融合](extensions/bupt-multisequence/supplement.md) · D → D 与残差网络等权平均（H2） | 0.5583 → **0.5668** | 相对 D，10 人均提高，9 人强边缘误差降低。层间变化幅度比从 0.838 降至 0.806，仍需核对细节。 |
+
+KCL 的真实邻层收益在北邮没有稳定复现。北邮 H2 比小组单层 M 的平均 SSIM 高约 0.0098。扩展模型另行预训练，M 与 H2 **仅比较均值**。上表的改善人数均来自同一实验内的逐人比较。
+
+各数据集分别评价。北邮为公开配对数据，每人实测 15 层，留一折之间训练样本重叠。[Leiden 外部对照](extensions/subject-fidelity/tables/external_processed.csv)使用经过高场掩膜处理的衍生数据，完整掩膜下三层模型的 MAE 高于低场输入。本仓库未使用本组自采影像。
+
+## 复核扩展结果与生成汇报
+
+在仓库根目录运行。第一项只需 Python 3.9 或更新版本的标准库，第二项另需 NumPy。两项均无需下载影像或加载模型。
 
 ```bash
 python3 extensions/subject-fidelity/verify.py
+python3 extensions/bupt-multisequence/verify.py
 ```
 
-- [KCL 既有测试集](extensions/subject-fidelity/tables/test.csv)中，将重复的中心层换成真实邻层，平均 SSIM 从 0.5221 提高到 0.5574，4 人均提高。验证集选定的融合方案取得 0.5622，但相对三层模型只有 2 人的 SSIM 进一步提高。
-- [北邮 0.2 T 留一实验](extensions/subject-fidelity/tables/transfer.csv)中，预训练后微调相对从头训练提高了 0.0407 SSIM，10 人中 9 人提高。
-- [Leiden 外部对照](extensions/subject-fidelity/tables/external_processed.csv)使用经过高场掩膜处理的衍生数据，完整掩膜下三层模型的 MAE 高于低场输入。三组数据分别评价，均未使用本组自采影像。
+如需从原稿和结果表[重新生成汇报](extensions/bupt-multisequence/REPRODUCE.md#生成小组汇报)，安装 `python-pptx` 后运行以下命令。
 
-以下保留原版实验说明、权重位置和历史入口。扩展实验的新增文件集中于 [extensions/subject-fidelity](extensions/subject-fidelity/)，不改变原有运行目录。
+```bash
+python3 extensions/bupt-multisequence/code/briefing.py
+```
+
+以下保留原版实验说明、权重位置和历史入口。后续实验分别位于 [subject-fidelity](extensions/subject-fidelity/) 和 [bupt-multisequence](extensions/bupt-multisequence/)，不改变原有运行目录。
 
 ---
 
